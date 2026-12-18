@@ -216,3 +216,70 @@ for (zona in unique(medias_mensuales$comunidad)) {
 
 par(mfrow = c(1, 1))
 dev.off()
+
+
+# ANÁLISIS DE CORRELACIONES
+# Variables numéricas que queremos estudiar
+variables <- c("ventas", "ocupacion", "interes_bf_num")
+
+# Matriz de correlaciones general
+cor(panel[, variables])
+
+# Matrices de correlación por comunidad
+correlaciones <- by(
+  panel[, variables],
+  panel$comunidad,
+  cor
+)
+
+print(correlaciones)
+
+# visualiziación de correlaciones
+png(
+  "figures/correlaciones_ventas_trends.png",
+  width = 1600,
+  height = 800,
+  res = 160
+)
+
+par(mfrow = c(1, 2))
+
+for (zona in unique(panel$comunidad)) {
+
+  datos <- panel[panel$comunidad == zona, ]
+
+  nombre <- if (grepl("Madrid", zona)) {
+    "Madrid"
+  } else {
+    "Comunitat Valenciana"
+  }
+
+  # Distinguir noviembre del resto de meses
+  colores <- ifelse(
+    datos$mes == 11,
+    "tomato",
+    "gray65"
+  )
+
+  plot(
+    datos$interes_bf_num,
+    datos$ventas,
+    pch = 16,
+    col = colores,
+    xlab = "Interés por Black Friday",
+    ylab = "Índice de ventas",
+    main = nombre
+  )
+
+  legend(
+    "topleft",
+    legend = c("Noviembre", "Otros meses"),
+    col = c("tomato", "gray65"),
+    pch = 16,
+    bty = "n",
+    cex = 0.8
+  )
+}
+
+par(mfrow = c(1, 1))
+dev.off()

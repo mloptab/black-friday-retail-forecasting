@@ -1,61 +1,262 @@
+# Data Sources and Preparation
 
-# Data Sources
+## 1. Overview
 
-This directory contains the datasets used in the Black Friday retail forecasting project.
+This directory contains the datasets used in the **Black Friday Retail Forecasting** project.
 
-## 1. INE — Retail Trade Indicators
+The study investigates the relationship between Black Friday search interest, retail sales and retail employment across Spanish autonomous communities.
+
+The dataset covers **January 2015 to December 2025**, using monthly observations.
+
+The analysis combines official economic indicators from the Spanish National Statistics Institute (INE) with regional search interest data from Google Trends.
+
+## 2. Data Sources
+
+### 2.1. INE — Retail Trade Indicators
 
 **Source:** Instituto Nacional de Estadística (INE), Spain.
 
-- `raw/ine_ventas.csv`: Retail sales index.
-- `raw/ine_ocupacion.csv`: Retail employment index.
+Two datasets are used:
+
+| File | Description |
+|---|---|
+| `raw/ine_ventas.csv` | Retail sales index |
+| `raw/ine_ocupacion.csv` | Retail employment index |
+
+**Characteristics:**
+
 - Frequency: Monthly.
 - Period: January 2015 – December 2025.
-- Geographic coverage: 17 autonomous communities.
+- Original geographic coverage: 17 autonomous communities.
+- Original observations: 2,244 per dataset.
+- File format: CSV, semicolon-separated, with comma decimal notation.
 
-Original INE tables:
-- Sales: https://www.ine.es/jaxiT3/Tabla.htm?t=60111
-- Employment: https://www.ine.es/jaxiT3/Tabla.htm?t=60120
+The variables represent statistical indices rather than absolute sales revenue or employment counts.
 
-## 2. Google Trends — Black Friday
+**Official sources:**
+
+- Retail sales: https://www.ine.es/jaxiT3/Tabla.htm?t=60111
+- Retail employment: https://www.ine.es/jaxiT3/Tabla.htm?t=60120
+
+### 2.2. Google Trends — Black Friday Search Interest
 
 **Source:** https://trends.google.com/
 
-Search term: `black friday`
+**Search configuration:**
 
-Files:
-- `raw/trends_espana.csv`: Spain.
-- `raw/trends_madrid.csv`: Comunidad de Madrid.
-- `raw/trends_valencia.csv`: Comunitat Valenciana.
+- Search term: `black friday`
+- Period: January 2015 – December 2025.
+- Frequency: Monthly.
+- Category: All categories.
+- Search type: Web Search.
 
-Frequency: Monthly.
+The following files contain the regional search interest series:
 
-Period: January 2015 – December 2025.
+| File | Geographic area |
+|---|---|
+| `raw/trends_andalucia.csv` | Andalucía |
+| `raw/trends_aragon.csv` | Aragón |
+| `raw/trends_castilla_leon.csv` | Castilla y León |
+| `raw/trends_cataluna.csv` | Cataluña |
+| `raw/trends_valencia.csv` | Comunitat Valenciana |
+| `raw/trends_galicia.csv` | Galicia |
+| `raw/trends_madrid.csv` | Comunidad de Madrid |
+| `raw/trends_pais_vasco.csv` | País Vasco |
 
-Google Trends provides normalized search interest indices.
-Regional series downloaded separately should not be interpreted
-as directly comparable absolute search volumes.
+An additional file, `raw/trends_espana.csv`, contains the national search interest series for Spain. It is retained as a supplementary source but is not included as a separate unit in the regional panel.
 
-## 3. Data Processing
+**Important methodological considerations:**
 
-The `raw/` directory preserves the downloaded datasets.
+Google Trends reports normalized search interest indices on a scale from 0 to 100.
 
-The `processed/` directory contains the datasets generated
-by the R preprocessing scripts.
+- The indices do not represent absolute search volumes.
+- Regional series were downloaded separately and are independently normalized.
+- Consequently, equal index values across regions do not necessarily represent equivalent search volumes.
+- The indices should primarily be interpreted as measures of relative search interest within each regional series.
 
-In Google Trends, values recorded as `<1` are provisionally
-represented as `0.5` for numerical analysis.
+These limitations must be considered when interpreting regional comparisons and econometric model coefficients.
 
-The original values and an indicator identifying these
-observations are preserved in the processed dataset.
+## 3. Panel Dataset
 
-The effect of this approximation will be evaluated later.
+The original analysis focused on Madrid and Comunitat Valenciana.
 
-## 4. Reproducibility
+The dataset was subsequently expanded to eight autonomous communities to support a broader panel data analysis.
 
-Data preparation is performed using scripts in `scripts/`.
+**Final panel structure:**
 
-The processed panel currently contains:
-- 2 autonomous communities.
-- 132 monthly observations per community.
-- Retail sales, retail employment and Black Friday search interest.
+| Characteristic | Value |
+|---|---|
+| Autonomous communities | 8 |
+| Monthly periods | 132 |
+| Time coverage | 2015–2025 |
+| Total observations | 1,056 |
+| Panel structure | Balanced |
+| Missing values | 0 |
+| Duplicated region-month combinations | 0 |
+
+Each community contains one observation for every month of the study period.
+
+The eight communities were deliberately selected rather than randomly sampled. Therefore, the panel does not represent a random sample of all Spanish autonomous communities.
+
+## 4. Directory Structure
+
+The data directory is organized as follows:
+
+```text
+data/
+├── raw/
+│   ├── ine_ventas.csv
+│   ├── ine_ocupacion.csv
+│   ├── trends_espana.csv
+│   ├── trends_andalucia.csv
+│   ├── trends_aragon.csv
+│   ├── trends_castilla_leon.csv
+│   ├── trends_cataluna.csv
+│   ├── trends_valencia.csv
+│   ├── trends_galicia.csv
+│   ├── trends_madrid.csv
+│   └── trends_pais_vasco.csv
+│
+├── processed/
+│   └── panel_black_friday.csv
+│
+└── README.md
+```
+
+### Raw Data
+
+The `raw/` directory preserves the original downloaded datasets.
+
+These files should not be manually modified. All preprocessing operations are performed programmatically to maintain reproducibility.
+
+### Processed Data
+
+The `processed/` directory contains the datasets generated by the R preprocessing scripts.
+
+The main processed dataset is:
+
+`processed/panel_black_friday.csv`
+
+## 5. Data Preparation
+
+Data preparation is performed using R.
+
+The main processing steps are:
+
+1. Import the original INE and Google Trends datasets.
+2. Select the eight autonomous communities.
+3. Standardize the monthly date format.
+4. Merge retail sales and employment using region and month as identifiers.
+5. Import and combine the regional Google Trends series.
+6. Merge the economic indicators with search interest data.
+7. Convert search interest values into numeric format.
+8. Validate the resulting panel and export the processed dataset.
+
+### 5.1. Date Standardization
+
+INE reports monthly periods using the format `YYYYMmm`, whereas Google Trends uses `YYYY-MM`.
+
+Google Trends dates are converted to match the INE format.
+
+Each observation is identified by the combination of:
+
+- `comunidad`: Autonomous community.
+- `periodo`: Monthly period.
+
+### 5.2. Treatment of Google Trends Values Below 1
+
+Google Trends includes observations reported as `<1`.
+
+These values indicate search interest below 1 on the normalized scale. They cannot be treated directly as numeric values.
+
+For the initial analysis, the following transformation is applied:
+
+| Original value | Processed value |
+|---|---|
+| `<1` | 0.5 |
+| `0` | 0 |
+| Numeric value | Unchanged |
+
+The value **0.5 is a provisional midpoint approximation**, not an observed measurement.
+
+To preserve traceability, the processed dataset includes:
+
+- `interes_bf`: Original Google Trends value.
+- `interes_bf_menor1`: Boolean indicator identifying observations originally reported as `<1`.
+- `interes_bf_num`: Numeric variable used in the analysis.
+
+The sensitivity of the econometric results to this approximation should be evaluated before drawing final conclusions.
+
+## 6. Processed Dataset Variables
+
+The processed panel contains eight variables:
+
+| Variable | Description |
+|---|---|
+| `comunidad` | Autonomous community identifier |
+| `periodo` | Monthly period |
+| `ventas` | Retail sales index |
+| `ocupacion` | Retail employment index |
+| `interes_bf` | Original Black Friday search interest |
+| `interes_bf_menor1` | Indicator for values originally reported as `<1` |
+| `interes_bf_num` | Numeric Black Friday search interest |
+| `mes` | Month of the year (1–12) |
+
+The panel is organized with one row per community and month.
+
+## 7. Data Validation
+
+The preparation script includes checks to verify data integrity.
+
+The following conditions have been verified:
+
+- All eight communities contain 132 monthly observations.
+- The panel contains 1,056 observations.
+- No missing values remain in the processed dataset.
+- There are no duplicated community-month combinations.
+- The search interest variable is numeric and retains its original 0–100 range.
+- The original Google Trends values remain available for verification.
+
+These checks are implemented in R to ensure that data preparation can be reproduced.
+
+## 8. Reproducibility
+
+All transformations are performed through scripts located in the project's `scripts/` directory.
+
+The main preprocessing script is:
+
+`src: scripts/preparar_datos.R`
+
+From the project root, the processed dataset can be regenerated in R using:
+
+```r
+source("scripts/preparar_datos.R", encoding = "UTF-8")
+```
+
+The project uses `renv` for dependency management.
+
+The `renv.lock` file records the package dependencies required to reproduce the computational environment.
+
+## 9. Limitations
+
+The main limitations of the dataset are:
+
+1. **Google Trends normalization:** Independently downloaded regional search indices are not directly comparable as absolute search volumes.
+2. **Approximate values:** Observations reported as `<1` are provisionally replaced by 0.5.
+3. **Geographic selection:** The eight autonomous communities are not a random sample of Spanish regions.
+4. **Observational data:** Statistical relationships between search interest, retail sales and employment should not be interpreted as causal effects without additional identification assumptions.
+5. **Seasonality and temporal dependence:** Retail indicators and Black Friday search interest exhibit temporal patterns that must be considered in the econometric and forecasting analyses.
+
+These limitations will be considered when interpreting the results.
+
+---
+
+**Project:** Black Friday Retail Forecasting
+
+**Language:** R
+
+**Data frequency:** Monthly
+
+**Study period:** 2015–2025
+
+**Data sources:** INE and Google Trends

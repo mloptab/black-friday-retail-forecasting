@@ -1,265 +1,1057 @@
-"comunidad","periodo","ventas","ocupacion","interes_bf","mes","interes_bf_menor1","interes_bf_num"
-"10 Comunitat Valenciana","2015M01",92.314,89.302,"<1","01",TRUE,0.5
-"10 Comunitat Valenciana","2015M02",79.116,89.334,"0","02",FALSE,0
-"10 Comunitat Valenciana","2015M03",86.083,89.957,"<1","03",TRUE,0.5
-"10 Comunitat Valenciana","2015M04",88.403,90.311,"0","04",FALSE,0
-"10 Comunitat Valenciana","2015M05",89.779,90.964,"<1","05",TRUE,0.5
-"10 Comunitat Valenciana","2015M06",92.45,91.983,"0","06",FALSE,0
-"10 Comunitat Valenciana","2015M07",106.515,93.98,"<1","07",TRUE,0.5
-"10 Comunitat Valenciana","2015M08",98.466,93.879,"<1","08",TRUE,0.5
-"10 Comunitat Valenciana","2015M09",94.147,91.87,"<1","09",TRUE,0.5
-"10 Comunitat Valenciana","2015M10",92.963,91.598,"2","10",FALSE,2
-"10 Comunitat Valenciana","2015M11",88.222,92.44,"57","11",FALSE,57
-"10 Comunitat Valenciana","2015M12",109.374,93.596,"1","12",FALSE,1
-"10 Comunitat Valenciana","2016M01",94.73,91.726,"<1","01",TRUE,0.5
-"10 Comunitat Valenciana","2016M02",86.73,91.473,"<1","02",TRUE,0.5
-"10 Comunitat Valenciana","2016M03",93.356,92.345,"<1","03",TRUE,0.5
-"10 Comunitat Valenciana","2016M04",94.603,92.683,"<1","04",TRUE,0.5
-"10 Comunitat Valenciana","2016M05",94.139,93.094,"<1","05",TRUE,0.5
-"10 Comunitat Valenciana","2016M06",100.856,94.657,"<1","06",TRUE,0.5
-"10 Comunitat Valenciana","2016M07",113.766,97.355,"<1","07",TRUE,0.5
-"10 Comunitat Valenciana","2016M08",105.323,97.139,"<1","08",TRUE,0.5
-"10 Comunitat Valenciana","2016M09",99.505,95.097,"1","09",FALSE,1
-"10 Comunitat Valenciana","2016M10",96.848,94.206,"3","10",FALSE,3
-"10 Comunitat Valenciana","2016M11",93.727,94.675,"80","11",FALSE,80
-"10 Comunitat Valenciana","2016M12",110.991,95.61,"1","12",FALSE,1
-"10 Comunitat Valenciana","2017M01",95.369,93.442,"1","01",FALSE,1
-"10 Comunitat Valenciana","2017M02",83.936,92.908,"<1","02",TRUE,0.5
-"10 Comunitat Valenciana","2017M03",94.218,93.75,"<1","03",TRUE,0.5
-"10 Comunitat Valenciana","2017M04",94.16,94.301,"<1","04",TRUE,0.5
-"10 Comunitat Valenciana","2017M05",97.25,94.641,"<1","05",TRUE,0.5
-"10 Comunitat Valenciana","2017M06",102.334,96.969,"<1","06",TRUE,0.5
-"10 Comunitat Valenciana","2017M07",113.905,98.923,"<1","07",TRUE,0.5
-"10 Comunitat Valenciana","2017M08",106.355,98.841,"<1","08",TRUE,0.5
-"10 Comunitat Valenciana","2017M09",100.539,96.587,"1","09",FALSE,1
-"10 Comunitat Valenciana","2017M10",95.101,96.787,"5","10",FALSE,5
-"10 Comunitat Valenciana","2017M11",95.848,96.99,"95","11",FALSE,95
-"10 Comunitat Valenciana","2017M12",112.334,97.978,"1","12",FALSE,1
-"10 Comunitat Valenciana","2018M01",96.929,95.633,"<1","01",TRUE,0.5
-"10 Comunitat Valenciana","2018M02",84.967,94.831,"<1","02",TRUE,0.5
-"10 Comunitat Valenciana","2018M03",96.786,95.635,"<1","03",TRUE,0.5
-"10 Comunitat Valenciana","2018M04",93.129,95.809,"<1","04",TRUE,0.5
-"10 Comunitat Valenciana","2018M05",97.619,96.461,"<1","05",TRUE,0.5
-"10 Comunitat Valenciana","2018M06",103.795,99.417,"1","06",FALSE,1
-"10 Comunitat Valenciana","2018M07",112.401,101.282,"<1","07",TRUE,0.5
-"10 Comunitat Valenciana","2018M08",104.066,100.719,"<1","08",TRUE,0.5
-"10 Comunitat Valenciana","2018M09",96.22,98.281,"1","09",FALSE,1
-"10 Comunitat Valenciana","2018M10",98.066,98.461,"6","10",FALSE,6
-"10 Comunitat Valenciana","2018M11",96.868,98.356,"100","11",FALSE,100
-"10 Comunitat Valenciana","2018M12",112.621,99.302,"1","12",FALSE,1
-"10 Comunitat Valenciana","2019M01",99.405,96.618,"1","01",FALSE,1
-"10 Comunitat Valenciana","2019M02",85.82,96.353,"<1","02",TRUE,0.5
-"10 Comunitat Valenciana","2019M03",94.096,96.746,"<1","03",TRUE,0.5
-"10 Comunitat Valenciana","2019M04",95.48,97.569,"<1","04",TRUE,0.5
-"10 Comunitat Valenciana","2019M05",99.258,97.86,"<1","05",TRUE,0.5
-"10 Comunitat Valenciana","2019M06",103.214,100.669,"1","06",FALSE,1
-"10 Comunitat Valenciana","2019M07",117.501,102.63,"<1","07",TRUE,0.5
-"10 Comunitat Valenciana","2019M08",107.335,102.225,"1","08",FALSE,1
-"10 Comunitat Valenciana","2019M09",99.235,99.572,"2","09",FALSE,2
-"10 Comunitat Valenciana","2019M10",101.217,99.495,"6","10",FALSE,6
-"10 Comunitat Valenciana","2019M11",100.52,99.845,"93","11",FALSE,93
-"10 Comunitat Valenciana","2019M12",115.865,101.316,"7","12",FALSE,7
-"10 Comunitat Valenciana","2020M01",100.561,98.572,"1","01",FALSE,1
-"10 Comunitat Valenciana","2020M02",91.847,98.136,"1","02",FALSE,1
-"10 Comunitat Valenciana","2020M03",83.652,97.278,"<1","03",TRUE,0.5
-"10 Comunitat Valenciana","2020M04",66.754,96.114,"<1","04",TRUE,0.5
-"10 Comunitat Valenciana","2020M05",82.783,95.472,"<1","05",TRUE,0.5
-"10 Comunitat Valenciana","2020M06",102.078,98.369,"<1","06",TRUE,0.5
-"10 Comunitat Valenciana","2020M07",113.197,99.601,"<1","07",TRUE,0.5
-"10 Comunitat Valenciana","2020M08",102.148,98.832,"1","08",FALSE,1
-"10 Comunitat Valenciana","2020M09",97.398,97.755,"1","09",FALSE,1
-"10 Comunitat Valenciana","2020M10",100.456,97.753,"8","10",FALSE,8
-"10 Comunitat Valenciana","2020M11",98.908,98.29,"61","11",FALSE,61
-"10 Comunitat Valenciana","2020M12",116.488,99.575,"2","12",FALSE,2
-"10 Comunitat Valenciana","2021M01",92.274,97.614,"1","01",FALSE,1
-"10 Comunitat Valenciana","2021M02",83.298,97.051,"<1","02",TRUE,0.5
-"10 Comunitat Valenciana","2021M03",95.741,97.329,"<1","03",TRUE,0.5
-"10 Comunitat Valenciana","2021M04",90.98,98.101,"<1","04",TRUE,0.5
-"10 Comunitat Valenciana","2021M05",98.274,98.813,"<1","05",TRUE,0.5
-"10 Comunitat Valenciana","2021M06",101.866,101.887,"<1","06",TRUE,0.5
-"10 Comunitat Valenciana","2021M07",115.198,103.173,"<1","07",TRUE,0.5
-"10 Comunitat Valenciana","2021M08",105.384,102.111,"1","08",FALSE,1
-"10 Comunitat Valenciana","2021M09",100.955,100.682,"1","09",FALSE,1
-"10 Comunitat Valenciana","2021M10",99.008,100.814,"6","10",FALSE,6
-"10 Comunitat Valenciana","2021M11",102.302,100.885,"51","11",FALSE,51
-"10 Comunitat Valenciana","2021M12",114.719,101.539,"2","12",FALSE,2
-"10 Comunitat Valenciana","2022M01",97.305,100.214,"1","01",FALSE,1
-"10 Comunitat Valenciana","2022M02",88.501,98.948,"<1","02",TRUE,0.5
-"10 Comunitat Valenciana","2022M03",95.966,99.44,"<1","03",TRUE,0.5
-"10 Comunitat Valenciana","2022M04",97.438,99.679,"<1","04",TRUE,0.5
-"10 Comunitat Valenciana","2022M05",101.383,100.173,"<1","05",TRUE,0.5
-"10 Comunitat Valenciana","2022M06",104.638,103.297,"<1","06",TRUE,0.5
-"10 Comunitat Valenciana","2022M07",114.505,105.121,"<1","07",TRUE,0.5
-"10 Comunitat Valenciana","2022M08",108.273,104.022,"1","08",FALSE,1
-"10 Comunitat Valenciana","2022M09",101.032,101.86,"1","09",FALSE,1
-"10 Comunitat Valenciana","2022M10",99.648,101.473,"6","10",FALSE,6
-"10 Comunitat Valenciana","2022M11",101.586,102.378,"56","11",FALSE,56
-"10 Comunitat Valenciana","2022M12",117.584,103.221,"1","12",FALSE,1
-"10 Comunitat Valenciana","2023M01",101.175,101.979,"1","01",FALSE,1
-"10 Comunitat Valenciana","2023M02",89.917,101.176,"<1","02",TRUE,0.5
-"10 Comunitat Valenciana","2023M03",100.425,102.531,"<1","03",TRUE,0.5
-"10 Comunitat Valenciana","2023M04",99.99,103.043,"<1","04",TRUE,0.5
-"10 Comunitat Valenciana","2023M05",104.715,103.983,"<1","05",TRUE,0.5
-"10 Comunitat Valenciana","2023M06",107.364,107.701,"<1","06",TRUE,0.5
-"10 Comunitat Valenciana","2023M07",119.226,109.043,"<1","07",TRUE,0.5
-"10 Comunitat Valenciana","2023M08",112.769,107.935,"1","08",FALSE,1
-"10 Comunitat Valenciana","2023M09",105.294,105.478,"1","09",FALSE,1
-"10 Comunitat Valenciana","2023M10",102.48,104.615,"7","10",FALSE,7
-"10 Comunitat Valenciana","2023M11",105.29,104.865,"55","11",FALSE,55
-"10 Comunitat Valenciana","2023M12",119.295,105.006,"2","12",FALSE,2
-"10 Comunitat Valenciana","2024M01",103.088,104.186,"1","01",FALSE,1
-"10 Comunitat Valenciana","2024M02",94.119,103.408,"<1","02",TRUE,0.5
-"10 Comunitat Valenciana","2024M03",101.49,104.568,"<1","03",TRUE,0.5
-"10 Comunitat Valenciana","2024M04",101.24,103.771,"<1","04",TRUE,0.5
-"10 Comunitat Valenciana","2024M05",106.93,104.629,"<1","05",TRUE,0.5
-"10 Comunitat Valenciana","2024M06",108.677,107.733,"<1","06",TRUE,0.5
-"10 Comunitat Valenciana","2024M07",125.498,109.833,"<1","07",TRUE,0.5
-"10 Comunitat Valenciana","2024M08",118.093,108.881,"1","08",FALSE,1
-"10 Comunitat Valenciana","2024M09",108.785,106.069,"2","09",FALSE,2
-"10 Comunitat Valenciana","2024M10",107.569,105.31,"6","10",FALSE,6
-"10 Comunitat Valenciana","2024M11",105.845,105.894,"50","11",FALSE,50
-"10 Comunitat Valenciana","2024M12",124.36,106.767,"4","12",FALSE,4
-"10 Comunitat Valenciana","2025M01",104.997,104.466,"1","01",FALSE,1
-"10 Comunitat Valenciana","2025M02",95.109,104.217,"<1","02",TRUE,0.5
-"10 Comunitat Valenciana","2025M03",104.288,104.842,"<1","03",TRUE,0.5
-"10 Comunitat Valenciana","2025M04",108.543,105.806,"<1","04",TRUE,0.5
-"10 Comunitat Valenciana","2025M05",113.593,106.071,"<1","05",TRUE,0.5
-"10 Comunitat Valenciana","2025M06",117.149,109.729,"1","06",FALSE,1
-"10 Comunitat Valenciana","2025M07",130.982,112.169,"<1","07",TRUE,0.5
-"10 Comunitat Valenciana","2025M08",120.022,111.183,"1","08",FALSE,1
-"10 Comunitat Valenciana","2025M09",115.67,107.958,"2","09",FALSE,2
-"10 Comunitat Valenciana","2025M10",113.773,106.816,"6","10",FALSE,6
-"10 Comunitat Valenciana","2025M11",114.843,107.712,"54","11",FALSE,54
-"10 Comunitat Valenciana","2025M12",131.03,108.065,"3","12",FALSE,3
-"13 Madrid, Comunidad de","2015M01",86.714,94.859,"<1","01",TRUE,0.5
-"13 Madrid, Comunidad de","2015M02",72.7,95.027,"<1","02",TRUE,0.5
-"13 Madrid, Comunidad de","2015M03",78.863,94.961,"<1","03",TRUE,0.5
-"13 Madrid, Comunidad de","2015M04",77.126,95.534,"<1","04",TRUE,0.5
-"13 Madrid, Comunidad de","2015M05",81.314,95.572,"<1","05",TRUE,0.5
-"13 Madrid, Comunidad de","2015M06",81.98,96.281,"<1","06",TRUE,0.5
-"13 Madrid, Comunidad de","2015M07",86.543,96.715,"<1","07",TRUE,0.5
-"13 Madrid, Comunidad de","2015M08",68.039,96.666,"<1","08",TRUE,0.5
-"13 Madrid, Comunidad de","2015M09",81.672,96.2,"<1","09",TRUE,0.5
-"13 Madrid, Comunidad de","2015M10",86.946,96.884,"2","10",FALSE,2
-"13 Madrid, Comunidad de","2015M11",85.445,97.106,"60","11",FALSE,60
-"13 Madrid, Comunidad de","2015M12",105.518,98.234,"1","12",FALSE,1
-"13 Madrid, Comunidad de","2016M01",92.421,96.405,"<1","01",TRUE,0.5
-"13 Madrid, Comunidad de","2016M02",80.961,96.15,"<1","02",TRUE,0.5
-"13 Madrid, Comunidad de","2016M03",83.084,96.426,"<1","03",TRUE,0.5
-"13 Madrid, Comunidad de","2016M04",85.666,97.107,"<1","04",TRUE,0.5
-"13 Madrid, Comunidad de","2016M05",86.113,96.622,"<1","05",TRUE,0.5
-"13 Madrid, Comunidad de","2016M06",89.321,97.757,"<1","06",TRUE,0.5
-"13 Madrid, Comunidad de","2016M07",91.193,98.3,"<1","07",TRUE,0.5
-"13 Madrid, Comunidad de","2016M08",72.614,98.16,"<1","08",TRUE,0.5
-"13 Madrid, Comunidad de","2016M09",86.222,97.844,"1","09",FALSE,1
-"13 Madrid, Comunidad de","2016M10",88.548,98.012,"3","10",FALSE,3
-"13 Madrid, Comunidad de","2016M11",90.168,98.574,"88","11",FALSE,88
-"13 Madrid, Comunidad de","2016M12",108.715,99.971,"1","12",FALSE,1
-"13 Madrid, Comunidad de","2017M01",94.898,98.055,"1","01",FALSE,1
-"13 Madrid, Comunidad de","2017M02",80.051,97.844,"1","02",FALSE,1
-"13 Madrid, Comunidad de","2017M03",88.169,98.207,"1","03",FALSE,1
-"13 Madrid, Comunidad de","2017M04",84.197,98.585,"1","04",FALSE,1
-"13 Madrid, Comunidad de","2017M05",89.901,98.379,"1","05",FALSE,1
-"13 Madrid, Comunidad de","2017M06",93.074,99.706,"1","06",FALSE,1
-"13 Madrid, Comunidad de","2017M07",94.137,99.161,"1","07",FALSE,1
-"13 Madrid, Comunidad de","2017M08",74.877,98.665,"1","08",FALSE,1
-"13 Madrid, Comunidad de","2017M09",88.693,98.76,"2","09",FALSE,2
-"13 Madrid, Comunidad de","2017M10",88.213,99.079,"5","10",FALSE,5
-"13 Madrid, Comunidad de","2017M11",95.73,100.097,"100","11",FALSE,100
-"13 Madrid, Comunidad de","2017M12",113.939,102.112,"1","12",FALSE,1
-"13 Madrid, Comunidad de","2018M01",98.404,99.637,"1","01",FALSE,1
-"13 Madrid, Comunidad de","2018M02",82.772,99.285,"<1","02",TRUE,0.5
-"13 Madrid, Comunidad de","2018M03",89.01,99.738,"<1","03",TRUE,0.5
-"13 Madrid, Comunidad de","2018M04",87.066,99.961,"<1","04",TRUE,0.5
-"13 Madrid, Comunidad de","2018M05",89.723,99.924,"<1","05",TRUE,0.5
-"13 Madrid, Comunidad de","2018M06",93.684,101.005,"1","06",FALSE,1
-"13 Madrid, Comunidad de","2018M07",94.814,100.958,"<1","07",TRUE,0.5
-"13 Madrid, Comunidad de","2018M08",76.221,100.599,"1","08",FALSE,1
-"13 Madrid, Comunidad de","2018M09",87.036,100.594,"1","09",FALSE,1
-"13 Madrid, Comunidad de","2018M10",92.995,101,"8","10",FALSE,8
-"13 Madrid, Comunidad de","2018M11",97.776,101.938,"93","11",FALSE,93
-"13 Madrid, Comunidad de","2018M12",114.278,102.837,"1","12",FALSE,1
-"13 Madrid, Comunidad de","2019M01",101.166,100.931,"1","01",FALSE,1
-"13 Madrid, Comunidad de","2019M02",84.37,100.588,"<1","02",TRUE,0.5
-"13 Madrid, Comunidad de","2019M03",92.535,100.573,"<1","03",TRUE,0.5
-"13 Madrid, Comunidad de","2019M04",89.309,100.576,"<1","04",TRUE,0.5
-"13 Madrid, Comunidad de","2019M05",94.928,100.958,"<1","05",TRUE,0.5
-"13 Madrid, Comunidad de","2019M06",97.185,101.91,"1","06",FALSE,1
-"13 Madrid, Comunidad de","2019M07",101.303,101.977,"<1","07",TRUE,0.5
-"13 Madrid, Comunidad de","2019M08",79.699,101.671,"1","08",FALSE,1
-"13 Madrid, Comunidad de","2019M09",93.77,101.736,"2","09",FALSE,2
-"13 Madrid, Comunidad de","2019M10",97.37,102.258,"7","10",FALSE,7
-"13 Madrid, Comunidad de","2019M11",100.247,103.42,"86","11",FALSE,86
-"13 Madrid, Comunidad de","2019M12",119.106,104.046,"7","12",FALSE,7
-"13 Madrid, Comunidad de","2020M01",102.841,102.016,"1","01",FALSE,1
-"13 Madrid, Comunidad de","2020M02",90.567,101.172,"<1","02",TRUE,0.5
-"13 Madrid, Comunidad de","2020M03",78.409,99.885,"<1","03",TRUE,0.5
-"13 Madrid, Comunidad de","2020M04",63.1,97.237,"<1","04",TRUE,0.5
-"13 Madrid, Comunidad de","2020M05",79.604,96.74,"<1","05",TRUE,0.5
-"13 Madrid, Comunidad de","2020M06",98.57,97.856,"1","06",FALSE,1
-"13 Madrid, Comunidad de","2020M07",99.677,98.295,"1","07",FALSE,1
-"13 Madrid, Comunidad de","2020M08",81.719,98.222,"1","08",FALSE,1
-"13 Madrid, Comunidad de","2020M09",94.382,98.086,"2","09",FALSE,2
-"13 Madrid, Comunidad de","2020M10",98.561,98.527,"9","10",FALSE,9
-"13 Madrid, Comunidad de","2020M11",100.992,98.941,"67","11",FALSE,67
-"13 Madrid, Comunidad de","2020M12",123.533,99.601,"2","12",FALSE,2
-"13 Madrid, Comunidad de","2021M01",96.837,98.088,"1","01",FALSE,1
-"13 Madrid, Comunidad de","2021M02",88.833,98.113,"1","02",FALSE,1
-"13 Madrid, Comunidad de","2021M03",98.886,98.083,"1","03",FALSE,1
-"13 Madrid, Comunidad de","2021M04",93.812,98.206,"<1","04",TRUE,0.5
-"13 Madrid, Comunidad de","2021M05",99.522,99.083,"<1","05",TRUE,0.5
-"13 Madrid, Comunidad de","2021M06",103.429,99.963,"1","06",FALSE,1
-"13 Madrid, Comunidad de","2021M07",100.607,101.32,"1","07",FALSE,1
-"13 Madrid, Comunidad de","2021M08",82.135,100.935,"1","08",FALSE,1
-"13 Madrid, Comunidad de","2021M09",98.929,100.736,"2","09",FALSE,2
-"13 Madrid, Comunidad de","2021M10",102.544,100.872,"7","10",FALSE,7
-"13 Madrid, Comunidad de","2021M11",110.062,101.969,"57","11",FALSE,57
-"13 Madrid, Comunidad de","2021M12",124.404,102.634,"2","12",FALSE,2
-"13 Madrid, Comunidad de","2022M01",105.98,101.498,"1","01",FALSE,1
-"13 Madrid, Comunidad de","2022M02",92.713,100.638,"1","02",FALSE,1
-"13 Madrid, Comunidad de","2022M03",99.52,100.306,"<1","03",TRUE,0.5
-"13 Madrid, Comunidad de","2022M04",96.914,99.977,"<1","04",TRUE,0.5
-"13 Madrid, Comunidad de","2022M05",105.146,100.844,"<1","05",TRUE,0.5
-"13 Madrid, Comunidad de","2022M06",106.525,101.708,"<1","06",TRUE,0.5
-"13 Madrid, Comunidad de","2022M07",102.604,103.245,"1","07",FALSE,1
-"13 Madrid, Comunidad de","2022M08",86.473,102.053,"1","08",FALSE,1
-"13 Madrid, Comunidad de","2022M09",101.192,102.407,"2","09",FALSE,2
-"13 Madrid, Comunidad de","2022M10",104.641,101.737,"6","10",FALSE,6
-"13 Madrid, Comunidad de","2022M11",109.732,101.807,"57","11",FALSE,57
-"13 Madrid, Comunidad de","2022M12",127.2,102.935,"1","12",FALSE,1
-"13 Madrid, Comunidad de","2023M01",111.617,102.179,"1","01",FALSE,1
-"13 Madrid, Comunidad de","2023M02",93.652,101.617,"<1","02",TRUE,0.5
-"13 Madrid, Comunidad de","2023M03",109.239,101.857,"<1","03",TRUE,0.5
-"13 Madrid, Comunidad de","2023M04",104.842,102.353,"<1","04",TRUE,0.5
-"13 Madrid, Comunidad de","2023M05",113.133,102.413,"<1","05",TRUE,0.5
-"13 Madrid, Comunidad de","2023M06",116.556,103.908,"<1","06",TRUE,0.5
-"13 Madrid, Comunidad de","2023M07",110.02,105.023,"<1","07",TRUE,0.5
-"13 Madrid, Comunidad de","2023M08",88.861,104.296,"1","08",FALSE,1
-"13 Madrid, Comunidad de","2023M09",103.575,105.761,"2","09",FALSE,2
-"13 Madrid, Comunidad de","2023M10",107.899,106.071,"7","10",FALSE,7
-"13 Madrid, Comunidad de","2023M11",114.692,107.337,"59","11",FALSE,59
-"13 Madrid, Comunidad de","2023M12",126.946,108.777,"2","12",FALSE,2
-"13 Madrid, Comunidad de","2024M01",112.992,107.567,"1","01",FALSE,1
-"13 Madrid, Comunidad de","2024M02",98.42,107.545,"<1","02",TRUE,0.5
-"13 Madrid, Comunidad de","2024M03",101.63,107.608,"<1","03",TRUE,0.5
-"13 Madrid, Comunidad de","2024M04",105.892,107.493,"<1","04",TRUE,0.5
-"13 Madrid, Comunidad de","2024M05",107.905,108.333,"<1","05",TRUE,0.5
-"13 Madrid, Comunidad de","2024M06",109.637,108.148,"1","06",FALSE,1
-"13 Madrid, Comunidad de","2024M07",108.758,109.309,"1","07",FALSE,1
-"13 Madrid, Comunidad de","2024M08",88.704,108.171,"1","08",FALSE,1
-"13 Madrid, Comunidad de","2024M09",105.449,109.05,"2","09",FALSE,2
-"13 Madrid, Comunidad de","2024M10",112.625,109.636,"7","10",FALSE,7
-"13 Madrid, Comunidad de","2024M11",114.396,111.496,"58","11",FALSE,58
-"13 Madrid, Comunidad de","2024M12",131.59,111.678,"5","12",FALSE,5
-"13 Madrid, Comunidad de","2025M01",113.59,109.637,"1","01",FALSE,1
-"13 Madrid, Comunidad de","2025M02",97.942,108.758,"<1","02",TRUE,0.5
-"13 Madrid, Comunidad de","2025M03",108.274,109.013,"<1","03",TRUE,0.5
-"13 Madrid, Comunidad de","2025M04",106.914,109.34,"<1","04",TRUE,0.5
-"13 Madrid, Comunidad de","2025M05",111.6,109.761,"<1","05",TRUE,0.5
-"13 Madrid, Comunidad de","2025M06",115.126,110.638,"1","06",FALSE,1
-"13 Madrid, Comunidad de","2025M07",112.693,111.587,"1","07",FALSE,1
-"13 Madrid, Comunidad de","2025M08",91.584,110.271,"1","08",FALSE,1
-"13 Madrid, Comunidad de","2025M09",111.062,109.949,"2","09",FALSE,2
-"13 Madrid, Comunidad de","2025M10",116.061,109.926,"7","10",FALSE,7
-"13 Madrid, Comunidad de","2025M11",119.652,111.711,"64","11",FALSE,64
-"13 Madrid, Comunidad de","2025M12",136.58,112.438,"4","12",FALSE,4
+"comunidad","periodo","ventas","ocupacion","interes_bf","interes_bf_menor1","interes_bf_num","mes"
+"01 Andalucía","2015M01",96.983,99.083,"<1",TRUE,0.5,1
+"01 Andalucía","2015M02",80.706,97.996,"<1",TRUE,0.5,2
+"01 Andalucía","2015M03",91.669,98.3,"<1",TRUE,0.5,3
+"01 Andalucía","2015M04",91.157,99.282,"<1",TRUE,0.5,4
+"01 Andalucía","2015M05",93.481,99.779,"<1",TRUE,0.5,5
+"01 Andalucía","2015M06",95.181,100.551,"<1",TRUE,0.5,6
+"01 Andalucía","2015M07",105.877,101.749,"<1",TRUE,0.5,7
+"01 Andalucía","2015M08",97.638,102.163,"<1",TRUE,0.5,8
+"01 Andalucía","2015M09",95.131,100.816,"<1",TRUE,0.5,9
+"01 Andalucía","2015M10",96.482,100.651,"2",FALSE,2,10
+"01 Andalucía","2015M11",92.734,100.403,"51",FALSE,51,11
+"01 Andalucía","2015M12",114.383,101.73,"1",FALSE,1,12
+"01 Andalucía","2016M01",99.349,100.055,"<1",TRUE,0.5,1
+"01 Andalucía","2016M02",86.953,98.977,"<1",TRUE,0.5,2
+"01 Andalucía","2016M03",95.343,99.467,"<1",TRUE,0.5,3
+"01 Andalucía","2016M04",95.091,100.046,"<1",TRUE,0.5,4
+"01 Andalucía","2016M05",93.579,100.637,"<1",TRUE,0.5,5
+"01 Andalucía","2016M06",98.492,102.015,"<1",TRUE,0.5,6
+"01 Andalucía","2016M07",107.814,103.322,"<1",TRUE,0.5,7
+"01 Andalucía","2016M08",100.946,102.99,"<1",TRUE,0.5,8
+"01 Andalucía","2016M09",96.358,101.606,"1",FALSE,1,9
+"01 Andalucía","2016M10",95.799,101.013,"3",FALSE,3,10
+"01 Andalucía","2016M11",96.101,102.033,"79",FALSE,79,11
+"01 Andalucía","2016M12",114.005,103.244,"1",FALSE,1,12
+"01 Andalucía","2017M01",98.083,101.005,"<1",TRUE,0.5,1
+"01 Andalucía","2017M02",83.546,100.216,"<1",TRUE,0.5,2
+"01 Andalucía","2017M03",96.701,100.536,"<1",TRUE,0.5,3
+"01 Andalucía","2017M04",94.888,101.314,"<1",TRUE,0.5,4
+"01 Andalucía","2017M05",98.3,101.304,"<1",TRUE,0.5,5
+"01 Andalucía","2017M06",102.449,102.723,"1",FALSE,1,6
+"01 Andalucía","2017M07",108.8,102.448,"1",FALSE,1,7
+"01 Andalucía","2017M08",103.018,102.137,"1",FALSE,1,8
+"01 Andalucía","2017M09",98.673,100.945,"1",FALSE,1,9
+"01 Andalucía","2017M10",94.901,100.543,"5",FALSE,5,10
+"01 Andalucía","2017M11",98.65,101.398,"92",FALSE,92,11
+"01 Andalucía","2017M12",114.821,102.61,"1",FALSE,1,12
+"01 Andalucía","2018M01",101.629,100.794,"1",FALSE,1,1
+"01 Andalucía","2018M02",85.643,99.952,"<1",TRUE,0.5,2
+"01 Andalucía","2018M03",96.834,100.233,"<1",TRUE,0.5,3
+"01 Andalucía","2018M04",95.717,100.332,"<1",TRUE,0.5,4
+"01 Andalucía","2018M05",97.464,100.58,"<1",TRUE,0.5,5
+"01 Andalucía","2018M06",101.831,102.365,"<1",TRUE,0.5,6
+"01 Andalucía","2018M07",108.004,103.123,"<1",TRUE,0.5,7
+"01 Andalucía","2018M08",102.962,102.557,"<1",TRUE,0.5,8
+"01 Andalucía","2018M09",97.332,101.397,"1",FALSE,1,9
+"01 Andalucía","2018M10",100.336,101.314,"7",FALSE,7,10
+"01 Andalucía","2018M11",100.464,102.309,"100",FALSE,100,11
+"01 Andalucía","2018M12",116.701,103.302,"1",FALSE,1,12
+"01 Andalucía","2019M01",103.962,101.473,"1",FALSE,1,1
+"01 Andalucía","2019M02",88.84,100.952,"<1",TRUE,0.5,2
+"01 Andalucía","2019M03",98.902,100.642,"<1",TRUE,0.5,3
+"01 Andalucía","2019M04",98.789,101.395,"<1",TRUE,0.5,4
+"01 Andalucía","2019M05",102.5,101.288,"<1",TRUE,0.5,5
+"01 Andalucía","2019M06",102.838,103.254,"1",FALSE,1,6
+"01 Andalucía","2019M07",114.551,103.904,"<1",TRUE,0.5,7
+"01 Andalucía","2019M08",108.865,103.655,"1",FALSE,1,8
+"01 Andalucía","2019M09",101.094,102.103,"2",FALSE,2,9
+"01 Andalucía","2019M10",104.354,101.861,"7",FALSE,7,10
+"01 Andalucía","2019M11",105.538,102.829,"90",FALSE,90,11
+"01 Andalucía","2019M12",119.147,104.122,"6",FALSE,6,12
+"01 Andalucía","2020M01",105.894,102.23,"1",FALSE,1,1
+"01 Andalucía","2020M02",94.426,101.599,"<1",TRUE,0.5,2
+"01 Andalucía","2020M03",85.05,100.047,"<1",TRUE,0.5,3
+"01 Andalucía","2020M04",64.421,98.238,"<1",TRUE,0.5,4
+"01 Andalucía","2020M05",77.93,97.211,"<1",TRUE,0.5,5
+"01 Andalucía","2020M06",99.193,98.534,"<1",TRUE,0.5,6
+"01 Andalucía","2020M07",108.958,99.63,"<1",TRUE,0.5,7
+"01 Andalucía","2020M08",102.542,99.788,"1",FALSE,1,8
+"01 Andalucía","2020M09",97.684,99.079,"2",FALSE,2,9
+"01 Andalucía","2020M10",100.225,98.848,"8",FALSE,8,10
+"01 Andalucía","2020M11",94.34,99.078,"61",FALSE,61,11
+"01 Andalucía","2020M12",115.294,100.045,"2",FALSE,2,12
+"01 Andalucía","2021M01",93.228,97.948,"1",FALSE,1,1
+"01 Andalucía","2021M02",82.495,97.107,"<1",TRUE,0.5,2
+"01 Andalucía","2021M03",96.977,97.274,"<1",TRUE,0.5,3
+"01 Andalucía","2021M04",91.409,98.048,"<1",TRUE,0.5,4
+"01 Andalucía","2021M05",95.245,99.117,"<1",TRUE,0.5,5
+"01 Andalucía","2021M06",100.973,100.558,"<1",TRUE,0.5,6
+"01 Andalucía","2021M07",112.105,102.249,"<1",TRUE,0.5,7
+"01 Andalucía","2021M08",104.494,101.497,"<1",TRUE,0.5,8
+"01 Andalucía","2021M09",99.939,101.378,"1",FALSE,1,9
+"01 Andalucía","2021M10",100.113,100.559,"6",FALSE,6,10
+"01 Andalucía","2021M11",105.12,101.64,"55",FALSE,55,11
+"01 Andalucía","2021M12",117.901,102.625,"2",FALSE,2,12
+"01 Andalucía","2022M01",98.601,101.623,"1",FALSE,1,1
+"01 Andalucía","2022M02",86.354,100.576,"<1",TRUE,0.5,2
+"01 Andalucía","2022M03",98.211,100.869,"<1",TRUE,0.5,3
+"01 Andalucía","2022M04",98.802,101.734,"<1",TRUE,0.5,4
+"01 Andalucía","2022M05",100.459,102.102,"<1",TRUE,0.5,5
+"01 Andalucía","2022M06",102.779,104.664,"<1",TRUE,0.5,6
+"01 Andalucía","2022M07",108.587,106.518,"<1",TRUE,0.5,7
+"01 Andalucía","2022M08",107.037,106.408,"1",FALSE,1,8
+"01 Andalucía","2022M09",100.679,105.101,"1",FALSE,1,9
+"01 Andalucía","2022M10",99.919,103.65,"6",FALSE,6,10
+"01 Andalucía","2022M11",101.38,103.675,"56",FALSE,56,11
+"01 Andalucía","2022M12",118.549,103.991,"1",FALSE,1,12
+"01 Andalucía","2023M01",99.907,102.801,"1",FALSE,1,1
+"01 Andalucía","2023M02",86.202,102.341,"<1",TRUE,0.5,2
+"01 Andalucía","2023M03",101.236,102.748,"<1",TRUE,0.5,3
+"01 Andalucía","2023M04",98.913,103.438,"<1",TRUE,0.5,4
+"01 Andalucía","2023M05",103.438,104.089,"<1",TRUE,0.5,5
+"01 Andalucía","2023M06",104.389,106.631,"<1",TRUE,0.5,6
+"01 Andalucía","2023M07",112.704,107.959,"<1",TRUE,0.5,7
+"01 Andalucía","2023M08",106.871,108.015,"<1",TRUE,0.5,8
+"01 Andalucía","2023M09",103.497,106.201,"1",FALSE,1,9
+"01 Andalucía","2023M10",101.197,104.842,"6",FALSE,6,10
+"01 Andalucía","2023M11",105.478,105.734,"55",FALSE,55,11
+"01 Andalucía","2023M12",120.618,106.906,"2",FALSE,2,12
+"01 Andalucía","2024M01",103.415,105.767,"1",FALSE,1,1
+"01 Andalucía","2024M02",93.035,105.098,"<1",TRUE,0.5,2
+"01 Andalucía","2024M03",102.013,105.952,"<1",TRUE,0.5,3
+"01 Andalucía","2024M04",104.269,106.911,"<1",TRUE,0.5,4
+"01 Andalucía","2024M05",105.506,107.362,"<1",TRUE,0.5,5
+"01 Andalucía","2024M06",105.537,109.577,"<1",TRUE,0.5,6
+"01 Andalucía","2024M07",116.174,110.944,"<1",TRUE,0.5,7
+"01 Andalucía","2024M08",111.541,111.266,"1",FALSE,1,8
+"01 Andalucía","2024M09",104.965,109.197,"2",FALSE,2,9
+"01 Andalucía","2024M10",108.701,108.076,"6",FALSE,6,10
+"01 Andalucía","2024M11",109.153,109.104,"54",FALSE,54,11
+"01 Andalucía","2024M12",125.385,109.763,"4",FALSE,4,12
+"01 Andalucía","2025M01",107.334,108.126,"1",FALSE,1,1
+"01 Andalucía","2025M02",94.137,107.202,"<1",TRUE,0.5,2
+"01 Andalucía","2025M03",105.102,107.732,"<1",TRUE,0.5,3
+"01 Andalucía","2025M04",107.722,108.012,"<1",TRUE,0.5,4
+"01 Andalucía","2025M05",112.205,108.629,"<1",TRUE,0.5,5
+"01 Andalucía","2025M06",111.208,111.439,"1",FALSE,1,6
+"01 Andalucía","2025M07",121.019,112.375,"<1",TRUE,0.5,7
+"01 Andalucía","2025M08",114.618,111.943,"1",FALSE,1,8
+"01 Andalucía","2025M09",112.285,109.705,"2",FALSE,2,9
+"01 Andalucía","2025M10",112.754,109.335,"6",FALSE,6,10
+"01 Andalucía","2025M11",113.052,110.087,"53",FALSE,53,11
+"01 Andalucía","2025M12",132.296,110.309,"3",FALSE,3,12
+"02 Aragón","2015M01",98.683,95.159,"0",FALSE,0,1
+"02 Aragón","2015M02",85.174,94.332,"0",FALSE,0,2
+"02 Aragón","2015M03",93.663,94.428,"0",FALSE,0,3
+"02 Aragón","2015M04",91.425,94.806,"0",FALSE,0,4
+"02 Aragón","2015M05",93.078,94.702,"0",FALSE,0,5
+"02 Aragón","2015M06",94.353,95.523,"0",FALSE,0,6
+"02 Aragón","2015M07",102.941,96.967,"0",FALSE,0,7
+"02 Aragón","2015M08",93.015,96.773,"0",FALSE,0,8
+"02 Aragón","2015M09",96.429,95.802,"<1",TRUE,0.5,9
+"02 Aragón","2015M10",99.526,96.228,"2",FALSE,2,10
+"02 Aragón","2015M11",93.025,96.562,"55",FALSE,55,11
+"02 Aragón","2015M12",118.571,97.767,"1",FALSE,1,12
+"02 Aragón","2016M01",100.255,95.742,"0",FALSE,0,1
+"02 Aragón","2016M02",90.327,95.767,"0",FALSE,0,2
+"02 Aragón","2016M03",96.581,96.134,"0",FALSE,0,3
+"02 Aragón","2016M04",96.07,96.515,"0",FALSE,0,4
+"02 Aragón","2016M05",94.841,96.335,"0",FALSE,0,5
+"02 Aragón","2016M06",98.843,96.961,"0",FALSE,0,6
+"02 Aragón","2016M07",106.003,99.007,"0",FALSE,0,7
+"02 Aragón","2016M08",98.165,99.151,"0",FALSE,0,8
+"02 Aragón","2016M09",96.943,97.79,"1",FALSE,1,9
+"02 Aragón","2016M10",98.476,97.906,"3",FALSE,3,10
+"02 Aragón","2016M11",96.498,98.818,"77",FALSE,77,11
+"02 Aragón","2016M12",118.681,99.85,"1",FALSE,1,12
+"02 Aragón","2017M01",97.719,96.982,"<1",TRUE,0.5,1
+"02 Aragón","2017M02",85.47,96.639,"0",FALSE,0,2
+"02 Aragón","2017M03",97.113,97.535,"<1",TRUE,0.5,3
+"02 Aragón","2017M04",94.035,97.406,"0",FALSE,0,4
+"02 Aragón","2017M05",97.627,97.912,"0",FALSE,0,5
+"02 Aragón","2017M06",100.079,99.151,"0",FALSE,0,6
+"02 Aragón","2017M07",105.679,99.679,"0",FALSE,0,7
+"02 Aragón","2017M08",99.082,99.802,"<1",TRUE,0.5,8
+"02 Aragón","2017M09",101.062,97.947,"1",FALSE,1,9
+"02 Aragón","2017M10",95.545,97.981,"5",FALSE,5,10
+"02 Aragón","2017M11",99.24,98.361,"97",FALSE,97,11
+"02 Aragón","2017M12",120.75,99.649,"1",FALSE,1,12
+"02 Aragón","2018M01",101.592,97.645,"<1",TRUE,0.5,1
+"02 Aragón","2018M02",90.327,97.137,"<1",TRUE,0.5,2
+"02 Aragón","2018M03",101.349,97.87,"<1",TRUE,0.5,3
+"02 Aragón","2018M04",97.082,97.533,"0",FALSE,0,4
+"02 Aragón","2018M05",99.623,97.886,"0",FALSE,0,5
+"02 Aragón","2018M06",102.768,98.971,"1",FALSE,1,6
+"02 Aragón","2018M07",107.462,99.643,"<1",TRUE,0.5,7
+"02 Aragón","2018M08",100.604,99.824,"<1",TRUE,0.5,8
+"02 Aragón","2018M09",99.834,98.503,"1",FALSE,1,9
+"02 Aragón","2018M10",101.01,98.337,"8",FALSE,8,10
+"02 Aragón","2018M11",100.245,99.112,"100",FALSE,100,11
+"02 Aragón","2018M12",118.074,100.451,"1",FALSE,1,12
+"02 Aragón","2019M01",103.645,98.818,"<1",TRUE,0.5,1
+"02 Aragón","2019M02",90.585,98.513,"<1",TRUE,0.5,2
+"02 Aragón","2019M03",99.947,98.678,"0",FALSE,0,3
+"02 Aragón","2019M04",98.209,98.306,"0",FALSE,0,4
+"02 Aragón","2019M05",100.229,98.756,"<1",TRUE,0.5,5
+"02 Aragón","2019M06",102.289,99.602,"<1",TRUE,0.5,6
+"02 Aragón","2019M07",111.362,100.362,"<1",TRUE,0.5,7
+"02 Aragón","2019M08",101.964,99.941,"<1",TRUE,0.5,8
+"02 Aragón","2019M09",100.752,99.017,"2",FALSE,2,9
+"02 Aragón","2019M10",102.516,99.361,"6",FALSE,6,10
+"02 Aragón","2019M11",103.88,100.13,"95",FALSE,95,11
+"02 Aragón","2019M12",120.957,101.306,"7",FALSE,7,12
+"02 Aragón","2020M01",104.061,99.937,"1",FALSE,1,1
+"02 Aragón","2020M02",94.557,99.754,"<1",TRUE,0.5,2
+"02 Aragón","2020M03",84.281,97.939,"<1",TRUE,0.5,3
+"02 Aragón","2020M04",65.789,96.63,"<1",TRUE,0.5,4
+"02 Aragón","2020M05",81.348,96.427,"<1",TRUE,0.5,5
+"02 Aragón","2020M06",103.244,98.399,"<1",TRUE,0.5,6
+"02 Aragón","2020M07",107.809,99.625,"<1",TRUE,0.5,7
+"02 Aragón","2020M08",97.755,99.272,"1",FALSE,1,8
+"02 Aragón","2020M09",100.24,98.337,"2",FALSE,2,9
+"02 Aragón","2020M10",101.982,98.583,"8",FALSE,8,10
+"02 Aragón","2020M11",97.981,99.127,"62",FALSE,62,11
+"02 Aragón","2020M12",120.202,100.073,"2",FALSE,2,12
+"02 Aragón","2021M01",93.284,98.18,"1",FALSE,1,1
+"02 Aragón","2021M02",88.409,98.057,"<1",TRUE,0.5,2
+"02 Aragón","2021M03",100.798,97.715,"<1",TRUE,0.5,3
+"02 Aragón","2021M04",92.565,98.219,"<1",TRUE,0.5,4
+"02 Aragón","2021M05",95.609,98.815,"0",FALSE,0,5
+"02 Aragón","2021M06",100.489,100.483,"1",FALSE,1,6
+"02 Aragón","2021M07",105.266,102.27,"<1",TRUE,0.5,7
+"02 Aragón","2021M08",95.562,101.379,"1",FALSE,1,8
+"02 Aragón","2021M09",100.017,100.44,"1",FALSE,1,9
+"02 Aragón","2021M10",101.436,100.958,"6",FALSE,6,10
+"02 Aragón","2021M11",105.473,101.483,"51",FALSE,51,11
+"02 Aragón","2021M12",121.092,101.999,"1",FALSE,1,12
+"02 Aragón","2022M01",96.731,100.791,"1",FALSE,1,1
+"02 Aragón","2022M02",90.394,100.044,"<1",TRUE,0.5,2
+"02 Aragón","2022M03",98.511,99.242,"<1",TRUE,0.5,3
+"02 Aragón","2022M04",96.359,99.744,"<1",TRUE,0.5,4
+"02 Aragón","2022M05",97.123,99.855,"<1",TRUE,0.5,5
+"02 Aragón","2022M06",100.457,100.868,"<1",TRUE,0.5,6
+"02 Aragón","2022M07",101.094,101.538,"<1",TRUE,0.5,7
+"02 Aragón","2022M08",96.554,101.194,"<1",TRUE,0.5,8
+"02 Aragón","2022M09",99.51,100.363,"1",FALSE,1,9
+"02 Aragón","2022M10",98.081,100.632,"6",FALSE,6,10
+"02 Aragón","2022M11",101.074,99.929,"56",FALSE,56,11
+"02 Aragón","2022M12",119.125,100.804,"1",FALSE,1,12
+"02 Aragón","2023M01",97.942,99.789,"<1",TRUE,0.5,1
+"02 Aragón","2023M02",89.397,99.183,"<1",TRUE,0.5,2
+"02 Aragón","2023M03",99.338,100.04,"<1",TRUE,0.5,3
+"02 Aragón","2023M04",93.391,100.947,"0",FALSE,0,4
+"02 Aragón","2023M05",97.413,100.885,"0",FALSE,0,5
+"02 Aragón","2023M06",99.556,102.254,"<1",TRUE,0.5,6
+"02 Aragón","2023M07",100.298,102.968,"<1",TRUE,0.5,7
+"02 Aragón","2023M08",95.299,102.427,"1",FALSE,1,8
+"02 Aragón","2023M09",97.596,100.241,"2",FALSE,2,9
+"02 Aragón","2023M10",98.64,101.911,"7",FALSE,7,10
+"02 Aragón","2023M11",103.663,101.993,"60",FALSE,60,11
+"02 Aragón","2023M12",120.791,103.492,"2",FALSE,2,12
+"02 Aragón","2024M01",101.047,100.934,"1",FALSE,1,1
+"02 Aragón","2024M02",92.827,100.138,"<1",TRUE,0.5,2
+"02 Aragón","2024M03",95.591,100.263,"<1",TRUE,0.5,3
+"02 Aragón","2024M04",96.022,100.067,"0",FALSE,0,4
+"02 Aragón","2024M05",100.598,100.284,"0",FALSE,0,5
+"02 Aragón","2024M06",98.237,101.72,"<1",TRUE,0.5,6
+"02 Aragón","2024M07",103.446,103.434,"<1",TRUE,0.5,7
+"02 Aragón","2024M08",99.025,103.522,"<1",TRUE,0.5,8
+"02 Aragón","2024M09",99.475,102.507,"1",FALSE,1,9
+"02 Aragón","2024M10",103.068,103.901,"7",FALSE,7,10
+"02 Aragón","2024M11",103.878,104.094,"50",FALSE,50,11
+"02 Aragón","2024M12",121.387,104.912,"4",FALSE,4,12
+"02 Aragón","2025M01",101.102,102.204,"1",FALSE,1,1
+"02 Aragón","2025M02",92.912,101.717,"<1",TRUE,0.5,2
+"02 Aragón","2025M03",99.458,101.498,"<1",TRUE,0.5,3
+"02 Aragón","2025M04",100,101.674,"0",FALSE,0,4
+"02 Aragón","2025M05",105.327,101.768,"0",FALSE,0,5
+"02 Aragón","2025M06",105.971,103.441,"1",FALSE,1,6
+"02 Aragón","2025M07",109.476,104.884,"1",FALSE,1,7
+"02 Aragón","2025M08",101.878,104.479,"1",FALSE,1,8
+"02 Aragón","2025M09",105.941,102.99,"2",FALSE,2,9
+"02 Aragón","2025M10",108.418,103.36,"6",FALSE,6,10
+"02 Aragón","2025M11",107.049,103.263,"50",FALSE,50,11
+"02 Aragón","2025M12",127.573,104.751,"3",FALSE,3,12
+"07 Castilla y León","2015M01",105.222,95.342,"0",FALSE,0,1
+"07 Castilla y León","2015M02",88.09,94.432,"0",FALSE,0,2
+"07 Castilla y León","2015M03",96.72,95.055,"0",FALSE,0,3
+"07 Castilla y León","2015M04",95.105,95.373,"0",FALSE,0,4
+"07 Castilla y León","2015M05",95.518,94.656,"0",FALSE,0,5
+"07 Castilla y León","2015M06",96.633,96.184,"0",FALSE,0,6
+"07 Castilla y León","2015M07",111.093,97.025,"0",FALSE,0,7
+"07 Castilla y León","2015M08",107.206,97.677,"0",FALSE,0,8
+"07 Castilla y León","2015M09",101.3,96.128,"<1",TRUE,0.5,9
+"07 Castilla y León","2015M10",102.713,95.814,"2",FALSE,2,10
+"07 Castilla y León","2015M11",96.048,96.364,"57",FALSE,57,11
+"07 Castilla y León","2015M12",120.828,97.297,"1",FALSE,1,12
+"07 Castilla y León","2016M01",105.864,96.27,"<1",TRUE,0.5,1
+"07 Castilla y León","2016M02",93.596,95.747,"0",FALSE,0,2
+"07 Castilla y León","2016M03",101.508,95.687,"<1",TRUE,0.5,3
+"07 Castilla y León","2016M04",99.608,96.019,"0",FALSE,0,4
+"07 Castilla y León","2016M05",98.797,95.925,"0",FALSE,0,5
+"07 Castilla y León","2016M06",102.423,97.197,"0",FALSE,0,6
+"07 Castilla y León","2016M07",112.867,97.939,"<1",TRUE,0.5,7
+"07 Castilla y León","2016M08",113.356,98.526,"0",FALSE,0,8
+"07 Castilla y León","2016M09",103.869,97.841,"1",FALSE,1,9
+"07 Castilla y León","2016M10",102.297,97.029,"3",FALSE,3,10
+"07 Castilla y León","2016M11",99.806,97.813,"88",FALSE,88,11
+"07 Castilla y León","2016M12",122.519,99.018,"1",FALSE,1,12
+"07 Castilla y León","2017M01",103.908,97.336,"<1",TRUE,0.5,1
+"07 Castilla y León","2017M02",89.242,96.795,"<1",TRUE,0.5,2
+"07 Castilla y León","2017M03",100.729,96.533,"<1",TRUE,0.5,3
+"07 Castilla y León","2017M04",98.687,97.104,"<1",TRUE,0.5,4
+"07 Castilla y León","2017M05",102.134,96.892,"<1",TRUE,0.5,5
+"07 Castilla y León","2017M06",104.913,98.359,"0",FALSE,0,6
+"07 Castilla y León","2017M07",111.444,99.518,"<1",TRUE,0.5,7
+"07 Castilla y León","2017M08",112.998,99.692,"<1",TRUE,0.5,8
+"07 Castilla y León","2017M09",104.349,98.685,"1",FALSE,1,9
+"07 Castilla y León","2017M10",99.829,97.747,"5",FALSE,5,10
+"07 Castilla y León","2017M11",100.713,98.034,"93",FALSE,93,11
+"07 Castilla y León","2017M12",121.274,99.164,"1",FALSE,1,12
+"07 Castilla y León","2018M01",105.108,97.439,"<1",TRUE,0.5,1
+"07 Castilla y León","2018M02",88.967,97.029,"<1",TRUE,0.5,2
+"07 Castilla y León","2018M03",100.749,97.184,"<1",TRUE,0.5,3
+"07 Castilla y León","2018M04",97.222,97.448,"0",FALSE,0,4
+"07 Castilla y León","2018M05",100.28,97.583,"0",FALSE,0,5
+"07 Castilla y León","2018M06",103.973,98.753,"<1",TRUE,0.5,6
+"07 Castilla y León","2018M07",110.852,100.327,"<1",TRUE,0.5,7
+"07 Castilla y León","2018M08",113.228,100.219,"<1",TRUE,0.5,8
+"07 Castilla y León","2018M09",100.162,98.987,"1",FALSE,1,9
+"07 Castilla y León","2018M10",104.241,98.762,"7",FALSE,7,10
+"07 Castilla y León","2018M11",101.199,99.082,"100",FALSE,100,11
+"07 Castilla y León","2018M12",120.955,100.051,"1",FALSE,1,12
+"07 Castilla y León","2019M01",106.158,98.627,"1",FALSE,1,1
+"07 Castilla y León","2019M02",90.295,98.55,"<1",TRUE,0.5,2
+"07 Castilla y León","2019M03",99.351,98.527,"<1",TRUE,0.5,3
+"07 Castilla y León","2019M04",98.366,98.964,"<1",TRUE,0.5,4
+"07 Castilla y León","2019M05",102.938,99.005,"<1",TRUE,0.5,5
+"07 Castilla y León","2019M06",101.798,100.436,"1",FALSE,1,6
+"07 Castilla y León","2019M07",115.242,101.702,"<1",TRUE,0.5,7
+"07 Castilla y León","2019M08",115.94,101.327,"<1",TRUE,0.5,8
+"07 Castilla y León","2019M09",101.036,100.084,"2",FALSE,2,9
+"07 Castilla y León","2019M10",104.011,99.586,"7",FALSE,7,10
+"07 Castilla y León","2019M11",101.996,100.053,"86",FALSE,86,11
+"07 Castilla y León","2019M12",120.51,101.592,"6",FALSE,6,12
+"07 Castilla y León","2020M01",105.495,99.37,"1",FALSE,1,1
+"07 Castilla y León","2020M02",93.904,99.165,"<1",TRUE,0.5,2
+"07 Castilla y León","2020M03",85.443,98.206,"<1",TRUE,0.5,3
+"07 Castilla y León","2020M04",68.426,97.134,"<1",TRUE,0.5,4
+"07 Castilla y León","2020M05",78.757,96.634,"<1",TRUE,0.5,5
+"07 Castilla y León","2020M06",98.739,97.996,"<1",TRUE,0.5,6
+"07 Castilla y León","2020M07",114.698,99.727,"<1",TRUE,0.5,7
+"07 Castilla y León","2020M08",111.197,99.563,"<1",TRUE,0.5,8
+"07 Castilla y León","2020M09",101.018,98.484,"1",FALSE,1,9
+"07 Castilla y León","2020M10",102.072,98.287,"9",FALSE,9,10
+"07 Castilla y León","2020M11",95.057,98.304,"60",FALSE,60,11
+"07 Castilla y León","2020M12",119.289,99.861,"2",FALSE,2,12
+"07 Castilla y León","2021M01",93.272,97.559,"1",FALSE,1,1
+"07 Castilla y León","2021M02",82.816,97.216,"<1",TRUE,0.5,2
+"07 Castilla y León","2021M03",100.011,97.317,"<1",TRUE,0.5,3
+"07 Castilla y León","2021M04",92.277,97.889,"<1",TRUE,0.5,4
+"07 Castilla y León","2021M05",94.973,99.149,"<1",TRUE,0.5,5
+"07 Castilla y León","2021M06",100.508,100.816,"<1",TRUE,0.5,6
+"07 Castilla y León","2021M07",111.584,101.995,"<1",TRUE,0.5,7
+"07 Castilla y León","2021M08",108.085,102.402,"<1",TRUE,0.5,8
+"07 Castilla y León","2021M09",98.566,101.12,"1",FALSE,1,9
+"07 Castilla y León","2021M10",99.809,100.414,"6",FALSE,6,10
+"07 Castilla y León","2021M11",101.144,101.151,"51",FALSE,51,11
+"07 Castilla y León","2021M12",116.955,102.971,"1",FALSE,1,12
+"07 Castilla y León","2022M01",99.068,100.839,"1",FALSE,1,1
+"07 Castilla y León","2022M02",90.149,99.639,"<1",TRUE,0.5,2
+"07 Castilla y León","2022M03",99.483,100.263,"<1",TRUE,0.5,3
+"07 Castilla y León","2022M04",99.782,100.007,"<1",TRUE,0.5,4
+"07 Castilla y León","2022M05",100.552,100.641,"<1",TRUE,0.5,5
+"07 Castilla y León","2022M06",103.019,102.34,"<1",TRUE,0.5,6
+"07 Castilla y León","2022M07",110.017,102.815,"<1",TRUE,0.5,7
+"07 Castilla y León","2022M08",111.897,102.551,"1",FALSE,1,8
+"07 Castilla y León","2022M09",101.584,101.067,"1",FALSE,1,9
+"07 Castilla y León","2022M10",99.396,100.678,"6",FALSE,6,10
+"07 Castilla y León","2022M11",100.113,101.237,"55",FALSE,55,11
+"07 Castilla y León","2022M12",116.526,102.253,"1",FALSE,1,12
+"07 Castilla y León","2023M01",98.451,101.445,"<1",TRUE,0.5,1
+"07 Castilla y León","2023M02",88.299,100.506,"<1",TRUE,0.5,2
+"07 Castilla y León","2023M03",99.619,101.293,"<1",TRUE,0.5,3
+"07 Castilla y León","2023M04",96.26,101.055,"<1",TRUE,0.5,4
+"07 Castilla y León","2023M05",98.749,101.778,"<1",TRUE,0.5,5
+"07 Castilla y León","2023M06",100.652,103.261,"<1",TRUE,0.5,6
+"07 Castilla y León","2023M07",108.096,104.504,"<1",TRUE,0.5,7
+"07 Castilla y León","2023M08",110.192,104.506,"<1",TRUE,0.5,8
+"07 Castilla y León","2023M09",98.586,103.026,"1",FALSE,1,9
+"07 Castilla y León","2023M10",98.769,102.629,"6",FALSE,6,10
+"07 Castilla y León","2023M11",101.209,102.963,"54",FALSE,54,11
+"07 Castilla y León","2023M12",115.682,104.236,"1",FALSE,1,12
+"07 Castilla y León","2024M01",99.374,101.796,"1",FALSE,1,1
+"07 Castilla y León","2024M02",90.545,101.227,"<1",TRUE,0.5,2
+"07 Castilla y León","2024M03",97.358,101.659,"<1",TRUE,0.5,3
+"07 Castilla y León","2024M04",96.684,101.512,"<1",TRUE,0.5,4
+"07 Castilla y León","2024M05",100.245,102.044,"0",FALSE,0,5
+"07 Castilla y León","2024M06",99.014,104.197,"<1",TRUE,0.5,6
+"07 Castilla y León","2024M07",111.306,106.378,"<1",TRUE,0.5,7
+"07 Castilla y León","2024M08",111.398,105.668,"<1",TRUE,0.5,8
+"07 Castilla y León","2024M09",99.322,103.796,"2",FALSE,2,9
+"07 Castilla y León","2024M10",102.392,103.426,"7",FALSE,7,10
+"07 Castilla y León","2024M11",101.423,103.584,"50",FALSE,50,11
+"07 Castilla y León","2024M12",116.323,104.264,"4",FALSE,4,12
+"07 Castilla y León","2025M01",101.524,102.452,"1",FALSE,1,1
+"07 Castilla y León","2025M02",89.64,101.903,"<1",TRUE,0.5,2
+"07 Castilla y León","2025M03",99.785,102.29,"<1",TRUE,0.5,3
+"07 Castilla y León","2025M04",99.303,102.473,"<1",TRUE,0.5,4
+"07 Castilla y León","2025M05",101.728,102.538,"<1",TRUE,0.5,5
+"07 Castilla y León","2025M06",101.987,104.727,"1",FALSE,1,6
+"07 Castilla y León","2025M07",112.719,106.805,"<1",TRUE,0.5,7
+"07 Castilla y León","2025M08",109.601,106.165,"<1",TRUE,0.5,8
+"07 Castilla y León","2025M09",103.001,104.236,"1",FALSE,1,9
+"07 Castilla y León","2025M10",106.258,103.84,"6",FALSE,6,10
+"07 Castilla y León","2025M11",104.205,104.714,"53",FALSE,53,11
+"07 Castilla y León","2025M12",123.442,104.943,"3",FALSE,3,12
+"09 Cataluña","2015M01",103.777,95.796,"<1",TRUE,0.5,1
+"09 Cataluña","2015M02",88.382,95.433,"<1",TRUE,0.5,2
+"09 Cataluña","2015M03",96.479,95.56,"<1",TRUE,0.5,3
+"09 Cataluña","2015M04",96.601,96.312,"<1",TRUE,0.5,4
+"09 Cataluña","2015M05",100.762,96.973,"<1",TRUE,0.5,5
+"09 Cataluña","2015M06",100.36,98.986,"<1",TRUE,0.5,6
+"09 Cataluña","2015M07",116.023,100.168,"<1",TRUE,0.5,7
+"09 Cataluña","2015M08",98.497,100.152,"<1",TRUE,0.5,8
+"09 Cataluña","2015M09",98.337,99.265,"<1",TRUE,0.5,9
+"09 Cataluña","2015M10",103.908,98.301,"2",FALSE,2,10
+"09 Cataluña","2015M11",98.947,98.787,"55",FALSE,55,11
+"09 Cataluña","2015M12",122.17,99.983,"1",FALSE,1,12
+"09 Cataluña","2016M01",104.328,98.021,"<1",TRUE,0.5,1
+"09 Cataluña","2016M02",92.811,97.651,"<1",TRUE,0.5,2
+"09 Cataluña","2016M03",98.164,97.731,"<1",TRUE,0.5,3
+"09 Cataluña","2016M04",102.811,98.469,"<1",TRUE,0.5,4
+"09 Cataluña","2016M05",101.405,98.777,"<1",TRUE,0.5,5
+"09 Cataluña","2016M06",105.911,100.909,"<1",TRUE,0.5,6
+"09 Cataluña","2016M07",118.341,102.033,"<1",TRUE,0.5,7
+"09 Cataluña","2016M08",102.271,101.753,"<1",TRUE,0.5,8
+"09 Cataluña","2016M09",101.99,100.655,"1",FALSE,1,9
+"09 Cataluña","2016M10",103.88,99.711,"3",FALSE,3,10
+"09 Cataluña","2016M11",100.645,100.033,"76",FALSE,76,11
+"09 Cataluña","2016M12",123.229,101.296,"1",FALSE,1,12
+"09 Cataluña","2017M01",101.709,98.989,"1",FALSE,1,1
+"09 Cataluña","2017M02",89.191,98.307,"1",FALSE,1,2
+"09 Cataluña","2017M03",100.331,98.71,"1",FALSE,1,3
+"09 Cataluña","2017M04",99.308,98.638,"1",FALSE,1,4
+"09 Cataluña","2017M05",103.331,99.495,"1",FALSE,1,5
+"09 Cataluña","2017M06",106.28,102.231,"1",FALSE,1,6
+"09 Cataluña","2017M07",117.296,102.762,"1",FALSE,1,7
+"09 Cataluña","2017M08",101.42,102.429,"1",FALSE,1,8
+"09 Cataluña","2017M09",102.289,100.877,"2",FALSE,2,9
+"09 Cataluña","2017M10",99.361,99.803,"4",FALSE,4,10
+"09 Cataluña","2017M11",101.346,100.601,"90",FALSE,90,11
+"09 Cataluña","2017M12",121.271,101.753,"1",FALSE,1,12
+"09 Cataluña","2018M01",102.862,99.593,"1",FALSE,1,1
+"09 Cataluña","2018M02",88.562,98.939,"<1",TRUE,0.5,2
+"09 Cataluña","2018M03",101.824,99.161,"<1",TRUE,0.5,3
+"09 Cataluña","2018M04",98.485,98.927,"<1",TRUE,0.5,4
+"09 Cataluña","2018M05",102.282,99.786,"<1",TRUE,0.5,5
+"09 Cataluña","2018M06",106.983,102.08,"<1",TRUE,0.5,6
+"09 Cataluña","2018M07",114.214,102.911,"<1",TRUE,0.5,7
+"09 Cataluña","2018M08",101.265,102.481,"1",FALSE,1,8
+"09 Cataluña","2018M09",97.17,101.153,"1",FALSE,1,9
+"09 Cataluña","2018M10",103.419,100.485,"6",FALSE,6,10
+"09 Cataluña","2018M11",102.142,101.688,"100",FALSE,100,11
+"09 Cataluña","2018M12",120.983,103.162,"1",FALSE,1,12
+"09 Cataluña","2019M01",103.708,100.944,"1",FALSE,1,1
+"09 Cataluña","2019M02",89.874,100.221,"<1",TRUE,0.5,2
+"09 Cataluña","2019M03",101.056,99.792,"<1",TRUE,0.5,3
+"09 Cataluña","2019M04",100.096,100.151,"<1",TRUE,0.5,4
+"09 Cataluña","2019M05",104.419,101.188,"<1",TRUE,0.5,5
+"09 Cataluña","2019M06",106.882,103.779,"1",FALSE,1,6
+"09 Cataluña","2019M07",118.571,104.336,"1",FALSE,1,7
+"09 Cataluña","2019M08",104.975,103.65,"1",FALSE,1,8
+"09 Cataluña","2019M09",100.695,101.816,"2",FALSE,2,9
+"09 Cataluña","2019M10",105.953,101.298,"6",FALSE,6,10
+"09 Cataluña","2019M11",106.413,102.299,"92",FALSE,92,11
+"09 Cataluña","2019M12",122.955,104.128,"7",FALSE,7,12
+"09 Cataluña","2020M01",103.991,101.639,"1",FALSE,1,1
+"09 Cataluña","2020M02",94.609,100.649,"<1",TRUE,0.5,2
+"09 Cataluña","2020M03",83.454,99.698,"<1",TRUE,0.5,3
+"09 Cataluña","2020M04",67.22,99.015,"<1",TRUE,0.5,4
+"09 Cataluña","2020M05",80.481,98.032,"<1",TRUE,0.5,5
+"09 Cataluña","2020M06",99.001,100.005,"<1",TRUE,0.5,6
+"09 Cataluña","2020M07",111.807,100.864,"<1",TRUE,0.5,7
+"09 Cataluña","2020M08",95.068,100.349,"1",FALSE,1,8
+"09 Cataluña","2020M09",96.542,98.968,"2",FALSE,2,9
+"09 Cataluña","2020M10",102.03,98.333,"8",FALSE,8,10
+"09 Cataluña","2020M11",95.685,98.256,"62",FALSE,62,11
+"09 Cataluña","2020M12",121.036,99.232,"2",FALSE,2,12
+"09 Cataluña","2021M01",90.904,97.743,"1",FALSE,1,1
+"09 Cataluña","2021M02",83.053,96.603,"<1",TRUE,0.5,2
+"09 Cataluña","2021M03",98.961,97.194,"<1",TRUE,0.5,3
+"09 Cataluña","2021M04",93.59,98.296,"<1",TRUE,0.5,4
+"09 Cataluña","2021M05",96.974,99.152,"<1",TRUE,0.5,5
+"09 Cataluña","2021M06",103.066,101.389,"<1",TRUE,0.5,6
+"09 Cataluña","2021M07",112.101,102.895,"<1",TRUE,0.5,7
+"09 Cataluña","2021M08",97.878,102.597,"1",FALSE,1,8
+"09 Cataluña","2021M09",97.117,100.547,"1",FALSE,1,9
+"09 Cataluña","2021M10",100.914,100.407,"6",FALSE,6,10
+"09 Cataluña","2021M11",104.932,100.985,"54",FALSE,54,11
+"09 Cataluña","2021M12",120.511,102.192,"2",FALSE,2,12
+"09 Cataluña","2022M01",96.516,100.505,"1",FALSE,1,1
+"09 Cataluña","2022M02",88.175,99.218,"1",FALSE,1,2
+"09 Cataluña","2022M03",95.646,98.762,"<1",TRUE,0.5,3
+"09 Cataluña","2022M04",96.647,99.353,"<1",TRUE,0.5,4
+"09 Cataluña","2022M05",100.524,101.019,"<1",TRUE,0.5,5
+"09 Cataluña","2022M06",104.282,104.06,"<1",TRUE,0.5,6
+"09 Cataluña","2022M07",114.071,105.515,"<1",TRUE,0.5,7
+"09 Cataluña","2022M08",103.447,105.386,"1",FALSE,1,8
+"09 Cataluña","2022M09",100.279,101.916,"2",FALSE,2,9
+"09 Cataluña","2022M10",100.271,101.066,"6",FALSE,6,10
+"09 Cataluña","2022M11",101.32,101.151,"54",FALSE,54,11
+"09 Cataluña","2022M12",119.694,102.361,"1",FALSE,1,12
+"09 Cataluña","2023M01",99.216,101.129,"1",FALSE,1,1
+"09 Cataluña","2023M02",88.74,99.772,"<1",TRUE,0.5,2
+"09 Cataluña","2023M03",99.953,100.337,"<1",TRUE,0.5,3
+"09 Cataluña","2023M04",97.311,101.265,"<1",TRUE,0.5,4
+"09 Cataluña","2023M05",104.091,103.954,"<1",TRUE,0.5,5
+"09 Cataluña","2023M06",108.883,107.819,"<1",TRUE,0.5,6
+"09 Cataluña","2023M07",117.404,109.537,"<1",TRUE,0.5,7
+"09 Cataluña","2023M08",105.693,107.658,"1",FALSE,1,8
+"09 Cataluña","2023M09",101.528,103.909,"2",FALSE,2,9
+"09 Cataluña","2023M10",101.318,101.711,"6",FALSE,6,10
+"09 Cataluña","2023M11",105.428,102.64,"61",FALSE,61,11
+"09 Cataluña","2023M12",122,102.965,"2",FALSE,2,12
+"09 Cataluña","2024M01",101.697,101.501,"1",FALSE,1,1
+"09 Cataluña","2024M02",92.694,100.797,"<1",TRUE,0.5,2
+"09 Cataluña","2024M03",99.763,101.357,"<1",TRUE,0.5,3
+"09 Cataluña","2024M04",99.921,101.716,"<1",TRUE,0.5,4
+"09 Cataluña","2024M05",104.735,103.499,"<1",TRUE,0.5,5
+"09 Cataluña","2024M06",108.175,108.336,"<1",TRUE,0.5,6
+"09 Cataluña","2024M07",120.491,110.28,"<1",TRUE,0.5,7
+"09 Cataluña","2024M08",108.428,108.786,"1",FALSE,1,8
+"09 Cataluña","2024M09",102.344,104.339,"2",FALSE,2,9
+"09 Cataluña","2024M10",106.64,101.876,"7",FALSE,7,10
+"09 Cataluña","2024M11",107.747,102.837,"54",FALSE,54,11
+"09 Cataluña","2024M12",128.063,103.78,"5",FALSE,5,12
+"09 Cataluña","2025M01",104.071,102.072,"1",FALSE,1,1
+"09 Cataluña","2025M02",93.568,101.256,"<1",TRUE,0.5,2
+"09 Cataluña","2025M03",103.124,101.548,"<1",TRUE,0.5,3
+"09 Cataluña","2025M04",103.882,102.602,"<1",TRUE,0.5,4
+"09 Cataluña","2025M05",110.151,105.789,"<1",TRUE,0.5,5
+"09 Cataluña","2025M06",117.328,113.143,"1",FALSE,1,6
+"09 Cataluña","2025M07",126.305,115.3,"<1",TRUE,0.5,7
+"09 Cataluña","2025M08",114.946,114.093,"1",FALSE,1,8
+"09 Cataluña","2025M09",108.926,107.745,"2",FALSE,2,9
+"09 Cataluña","2025M10",112.308,103.784,"7",FALSE,7,10
+"09 Cataluña","2025M11",111.464,104.327,"56",FALSE,56,11
+"09 Cataluña","2025M12",132.51,105.169,"3",FALSE,3,12
+"10 Comunitat Valenciana","2015M01",92.314,89.302,"<1",TRUE,0.5,1
+"10 Comunitat Valenciana","2015M02",79.116,89.334,"0",FALSE,0,2
+"10 Comunitat Valenciana","2015M03",86.083,89.957,"<1",TRUE,0.5,3
+"10 Comunitat Valenciana","2015M04",88.403,90.311,"0",FALSE,0,4
+"10 Comunitat Valenciana","2015M05",89.779,90.964,"<1",TRUE,0.5,5
+"10 Comunitat Valenciana","2015M06",92.45,91.983,"0",FALSE,0,6
+"10 Comunitat Valenciana","2015M07",106.515,93.98,"<1",TRUE,0.5,7
+"10 Comunitat Valenciana","2015M08",98.466,93.879,"<1",TRUE,0.5,8
+"10 Comunitat Valenciana","2015M09",94.147,91.87,"<1",TRUE,0.5,9
+"10 Comunitat Valenciana","2015M10",92.963,91.598,"2",FALSE,2,10
+"10 Comunitat Valenciana","2015M11",88.222,92.44,"57",FALSE,57,11
+"10 Comunitat Valenciana","2015M12",109.374,93.596,"1",FALSE,1,12
+"10 Comunitat Valenciana","2016M01",94.73,91.726,"<1",TRUE,0.5,1
+"10 Comunitat Valenciana","2016M02",86.73,91.473,"<1",TRUE,0.5,2
+"10 Comunitat Valenciana","2016M03",93.356,92.345,"<1",TRUE,0.5,3
+"10 Comunitat Valenciana","2016M04",94.603,92.683,"<1",TRUE,0.5,4
+"10 Comunitat Valenciana","2016M05",94.139,93.094,"<1",TRUE,0.5,5
+"10 Comunitat Valenciana","2016M06",100.856,94.657,"<1",TRUE,0.5,6
+"10 Comunitat Valenciana","2016M07",113.766,97.355,"<1",TRUE,0.5,7
+"10 Comunitat Valenciana","2016M08",105.323,97.139,"<1",TRUE,0.5,8
+"10 Comunitat Valenciana","2016M09",99.505,95.097,"1",FALSE,1,9
+"10 Comunitat Valenciana","2016M10",96.848,94.206,"3",FALSE,3,10
+"10 Comunitat Valenciana","2016M11",93.727,94.675,"80",FALSE,80,11
+"10 Comunitat Valenciana","2016M12",110.991,95.61,"1",FALSE,1,12
+"10 Comunitat Valenciana","2017M01",95.369,93.442,"1",FALSE,1,1
+"10 Comunitat Valenciana","2017M02",83.936,92.908,"<1",TRUE,0.5,2
+"10 Comunitat Valenciana","2017M03",94.218,93.75,"<1",TRUE,0.5,3
+"10 Comunitat Valenciana","2017M04",94.16,94.301,"<1",TRUE,0.5,4
+"10 Comunitat Valenciana","2017M05",97.25,94.641,"<1",TRUE,0.5,5
+"10 Comunitat Valenciana","2017M06",102.334,96.969,"<1",TRUE,0.5,6
+"10 Comunitat Valenciana","2017M07",113.905,98.923,"<1",TRUE,0.5,7
+"10 Comunitat Valenciana","2017M08",106.355,98.841,"<1",TRUE,0.5,8
+"10 Comunitat Valenciana","2017M09",100.539,96.587,"1",FALSE,1,9
+"10 Comunitat Valenciana","2017M10",95.101,96.787,"5",FALSE,5,10
+"10 Comunitat Valenciana","2017M11",95.848,96.99,"95",FALSE,95,11
+"10 Comunitat Valenciana","2017M12",112.334,97.978,"1",FALSE,1,12
+"10 Comunitat Valenciana","2018M01",96.929,95.633,"<1",TRUE,0.5,1
+"10 Comunitat Valenciana","2018M02",84.967,94.831,"<1",TRUE,0.5,2
+"10 Comunitat Valenciana","2018M03",96.786,95.635,"<1",TRUE,0.5,3
+"10 Comunitat Valenciana","2018M04",93.129,95.809,"<1",TRUE,0.5,4
+"10 Comunitat Valenciana","2018M05",97.619,96.461,"<1",TRUE,0.5,5
+"10 Comunitat Valenciana","2018M06",103.795,99.417,"1",FALSE,1,6
+"10 Comunitat Valenciana","2018M07",112.401,101.282,"<1",TRUE,0.5,7
+"10 Comunitat Valenciana","2018M08",104.066,100.719,"<1",TRUE,0.5,8
+"10 Comunitat Valenciana","2018M09",96.22,98.281,"1",FALSE,1,9
+"10 Comunitat Valenciana","2018M10",98.066,98.461,"6",FALSE,6,10
+"10 Comunitat Valenciana","2018M11",96.868,98.356,"100",FALSE,100,11
+"10 Comunitat Valenciana","2018M12",112.621,99.302,"1",FALSE,1,12
+"10 Comunitat Valenciana","2019M01",99.405,96.618,"1",FALSE,1,1
+"10 Comunitat Valenciana","2019M02",85.82,96.353,"<1",TRUE,0.5,2
+"10 Comunitat Valenciana","2019M03",94.096,96.746,"<1",TRUE,0.5,3
+"10 Comunitat Valenciana","2019M04",95.48,97.569,"<1",TRUE,0.5,4
+"10 Comunitat Valenciana","2019M05",99.258,97.86,"<1",TRUE,0.5,5
+"10 Comunitat Valenciana","2019M06",103.214,100.669,"1",FALSE,1,6
+"10 Comunitat Valenciana","2019M07",117.501,102.63,"<1",TRUE,0.5,7
+"10 Comunitat Valenciana","2019M08",107.335,102.225,"1",FALSE,1,8
+"10 Comunitat Valenciana","2019M09",99.235,99.572,"2",FALSE,2,9
+"10 Comunitat Valenciana","2019M10",101.217,99.495,"6",FALSE,6,10
+"10 Comunitat Valenciana","2019M11",100.52,99.845,"93",FALSE,93,11
+"10 Comunitat Valenciana","2019M12",115.865,101.316,"7",FALSE,7,12
+"10 Comunitat Valenciana","2020M01",100.561,98.572,"1",FALSE,1,1
+"10 Comunitat Valenciana","2020M02",91.847,98.136,"1",FALSE,1,2
+"10 Comunitat Valenciana","2020M03",83.652,97.278,"<1",TRUE,0.5,3
+"10 Comunitat Valenciana","2020M04",66.754,96.114,"<1",TRUE,0.5,4
+"10 Comunitat Valenciana","2020M05",82.783,95.472,"<1",TRUE,0.5,5
+"10 Comunitat Valenciana","2020M06",102.078,98.369,"<1",TRUE,0.5,6
+"10 Comunitat Valenciana","2020M07",113.197,99.601,"<1",TRUE,0.5,7
+"10 Comunitat Valenciana","2020M08",102.148,98.832,"1",FALSE,1,8
+"10 Comunitat Valenciana","2020M09",97.398,97.755,"1",FALSE,1,9
+"10 Comunitat Valenciana","2020M10",100.456,97.753,"8",FALSE,8,10
+"10 Comunitat Valenciana","2020M11",98.908,98.29,"61",FALSE,61,11
+"10 Comunitat Valenciana","2020M12",116.488,99.575,"2",FALSE,2,12
+"10 Comunitat Valenciana","2021M01",92.274,97.614,"1",FALSE,1,1
+"10 Comunitat Valenciana","2021M02",83.298,97.051,"<1",TRUE,0.5,2
+"10 Comunitat Valenciana","2021M03",95.741,97.329,"<1",TRUE,0.5,3
+"10 Comunitat Valenciana","2021M04",90.98,98.101,"<1",TRUE,0.5,4
+"10 Comunitat Valenciana","2021M05",98.274,98.813,"<1",TRUE,0.5,5
+"10 Comunitat Valenciana","2021M06",101.866,101.887,"<1",TRUE,0.5,6
+"10 Comunitat Valenciana","2021M07",115.198,103.173,"<1",TRUE,0.5,7
+"10 Comunitat Valenciana","2021M08",105.384,102.111,"1",FALSE,1,8
+"10 Comunitat Valenciana","2021M09",100.955,100.682,"1",FALSE,1,9
+"10 Comunitat Valenciana","2021M10",99.008,100.814,"6",FALSE,6,10
+"10 Comunitat Valenciana","2021M11",102.302,100.885,"51",FALSE,51,11
+"10 Comunitat Valenciana","2021M12",114.719,101.539,"2",FALSE,2,12
+"10 Comunitat Valenciana","2022M01",97.305,100.214,"1",FALSE,1,1
+"10 Comunitat Valenciana","2022M02",88.501,98.948,"<1",TRUE,0.5,2
+"10 Comunitat Valenciana","2022M03",95.966,99.44,"<1",TRUE,0.5,3
+"10 Comunitat Valenciana","2022M04",97.438,99.679,"<1",TRUE,0.5,4
+"10 Comunitat Valenciana","2022M05",101.383,100.173,"<1",TRUE,0.5,5
+"10 Comunitat Valenciana","2022M06",104.638,103.297,"<1",TRUE,0.5,6
+"10 Comunitat Valenciana","2022M07",114.505,105.121,"<1",TRUE,0.5,7
+"10 Comunitat Valenciana","2022M08",108.273,104.022,"1",FALSE,1,8
+"10 Comunitat Valenciana","2022M09",101.032,101.86,"1",FALSE,1,9
+"10 Comunitat Valenciana","2022M10",99.648,101.473,"6",FALSE,6,10
+"10 Comunitat Valenciana","2022M11",101.586,102.378,"56",FALSE,56,11
+"10 Comunitat Valenciana","2022M12",117.584,103.221,"1",FALSE,1,12
+"10 Comunitat Valenciana","2023M01",101.175,101.979,"1",FALSE,1,1
+"10 Comunitat Valenciana","2023M02",89.917,101.176,"<1",TRUE,0.5,2
+"10 Comunitat Valenciana","2023M03",100.425,102.531,"<1",TRUE,0.5,3
+"10 Comunitat Valenciana","2023M04",99.99,103.043,"<1",TRUE,0.5,4
+"10 Comunitat Valenciana","2023M05",104.715,103.983,"<1",TRUE,0.5,5
+"10 Comunitat Valenciana","2023M06",107.364,107.701,"<1",TRUE,0.5,6
+"10 Comunitat Valenciana","2023M07",119.226,109.043,"<1",TRUE,0.5,7
+"10 Comunitat Valenciana","2023M08",112.769,107.935,"1",FALSE,1,8
+"10 Comunitat Valenciana","2023M09",105.294,105.478,"1",FALSE,1,9
+"10 Comunitat Valenciana","2023M10",102.48,104.615,"7",FALSE,7,10
+"10 Comunitat Valenciana","2023M11",105.29,104.865,"55",FALSE,55,11
+"10 Comunitat Valenciana","2023M12",119.295,105.006,"2",FALSE,2,12
+"10 Comunitat Valenciana","2024M01",103.088,104.186,"1",FALSE,1,1
+"10 Comunitat Valenciana","2024M02",94.119,103.408,"<1",TRUE,0.5,2
+"10 Comunitat Valenciana","2024M03",101.49,104.568,"<1",TRUE,0.5,3
+"10 Comunitat Valenciana","2024M04",101.24,103.771,"<1",TRUE,0.5,4
+"10 Comunitat Valenciana","2024M05",106.93,104.629,"<1",TRUE,0.5,5
+"10 Comunitat Valenciana","2024M06",108.677,107.733,"<1",TRUE,0.5,6
+"10 Comunitat Valenciana","2024M07",125.498,109.833,"<1",TRUE,0.5,7
+"10 Comunitat Valenciana","2024M08",118.093,108.881,"1",FALSE,1,8
+"10 Comunitat Valenciana","2024M09",108.785,106.069,"2",FALSE,2,9
+"10 Comunitat Valenciana","2024M10",107.569,105.31,"6",FALSE,6,10
+"10 Comunitat Valenciana","2024M11",105.845,105.894,"50",FALSE,50,11
+"10 Comunitat Valenciana","2024M12",124.36,106.767,"4",FALSE,4,12
+"10 Comunitat Valenciana","2025M01",104.997,104.466,"1",FALSE,1,1
+"10 Comunitat Valenciana","2025M02",95.109,104.217,"<1",TRUE,0.5,2
+"10 Comunitat Valenciana","2025M03",104.288,104.842,"<1",TRUE,0.5,3
+"10 Comunitat Valenciana","2025M04",108.543,105.806,"<1",TRUE,0.5,4
+"10 Comunitat Valenciana","2025M05",113.593,106.071,"<1",TRUE,0.5,5
+"10 Comunitat Valenciana","2025M06",117.149,109.729,"1",FALSE,1,6
+"10 Comunitat Valenciana","2025M07",130.982,112.169,"<1",TRUE,0.5,7
+"10 Comunitat Valenciana","2025M08",120.022,111.183,"1",FALSE,1,8
+"10 Comunitat Valenciana","2025M09",115.67,107.958,"2",FALSE,2,9
+"10 Comunitat Valenciana","2025M10",113.773,106.816,"6",FALSE,6,10
+"10 Comunitat Valenciana","2025M11",114.843,107.712,"54",FALSE,54,11
+"10 Comunitat Valenciana","2025M12",131.03,108.065,"3",FALSE,3,12
+"12 Galicia","2015M01",97.465,96.231,"0",FALSE,0,1
+"12 Galicia","2015M02",78.926,95.761,"<1",TRUE,0.5,2
+"12 Galicia","2015M03",84.237,95.888,"0",FALSE,0,3
+"12 Galicia","2015M04",85.845,96.386,"0",FALSE,0,4
+"12 Galicia","2015M05",87.436,96.444,"<1",TRUE,0.5,5
+"12 Galicia","2015M06",89.084,97.365,"0",FALSE,0,6
+"12 Galicia","2015M07",100.439,98.287,"<1",TRUE,0.5,7
+"12 Galicia","2015M08",97.413,98.303,"0",FALSE,0,8
+"12 Galicia","2015M09",92.649,97.539,"1",FALSE,1,9
+"12 Galicia","2015M10",94.698,96.925,"2",FALSE,2,10
+"12 Galicia","2015M11",90.265,97.158,"54",FALSE,54,11
+"12 Galicia","2015M12",113.664,98.655,"1",FALSE,1,12
+"12 Galicia","2016M01",99.155,97.18,"<1",TRUE,0.5,1
+"12 Galicia","2016M02",83.668,96.593,"0",FALSE,0,2
+"12 Galicia","2016M03",90.105,97.098,"<1",TRUE,0.5,3
+"12 Galicia","2016M04",89.998,97.104,"<1",TRUE,0.5,4
+"12 Galicia","2016M05",88.929,97.159,"<1",TRUE,0.5,5
+"12 Galicia","2016M06",93.059,98.391,"<1",TRUE,0.5,6
+"12 Galicia","2016M07",103.921,99.475,"0",FALSE,0,7
+"12 Galicia","2016M08",100.471,99.783,"0",FALSE,0,8
+"12 Galicia","2016M09",95.56,98.65,"1",FALSE,1,9
+"12 Galicia","2016M10",95.104,98.085,"4",FALSE,4,10
+"12 Galicia","2016M11",94.351,98.922,"89",FALSE,89,11
+"12 Galicia","2016M12",115.353,100.343,"1",FALSE,1,12
+"12 Galicia","2017M01",99.81,98.069,"<1",TRUE,0.5,1
+"12 Galicia","2017M02",81.924,97.778,"0",FALSE,0,2
+"12 Galicia","2017M03",92.726,97.644,"<1",TRUE,0.5,3
+"12 Galicia","2017M04",90.376,98.042,"<1",TRUE,0.5,4
+"12 Galicia","2017M05",93.378,98.037,"<1",TRUE,0.5,5
+"12 Galicia","2017M06",97.777,99.98,"<1",TRUE,0.5,6
+"12 Galicia","2017M07",105.602,100.4,"<1",TRUE,0.5,7
+"12 Galicia","2017M08",102.601,100.603,"<1",TRUE,0.5,8
+"12 Galicia","2017M09",96.422,98.779,"2",FALSE,2,9
+"12 Galicia","2017M10",92.3,98.411,"6",FALSE,6,10
+"12 Galicia","2017M11",94.827,98.793,"97",FALSE,97,11
+"12 Galicia","2017M12",116.163,100.035,"1",FALSE,1,12
+"12 Galicia","2018M01",100.932,98.694,"1",FALSE,1,1
+"12 Galicia","2018M02",85.079,98.367,"<1",TRUE,0.5,2
+"12 Galicia","2018M03",95.218,98.718,"<1",TRUE,0.5,3
+"12 Galicia","2018M04",90.96,98.922,"<1",TRUE,0.5,4
+"12 Galicia","2018M05",93.365,99.175,"<1",TRUE,0.5,5
+"12 Galicia","2018M06",99.057,100.943,"1",FALSE,1,6
+"12 Galicia","2018M07",104.195,101.676,"<1",TRUE,0.5,7
+"12 Galicia","2018M08",104.562,101.593,"<1",TRUE,0.5,8
+"12 Galicia","2018M09",93.102,99.555,"1",FALSE,1,9
+"12 Galicia","2018M10",95.906,99.455,"8",FALSE,8,10
+"12 Galicia","2018M11",94.602,99.967,"100",FALSE,100,11
+"12 Galicia","2018M12",113.946,100.975,"1",FALSE,1,12
+"12 Galicia","2019M01",101.303,99.368,"1",FALSE,1,1
+"12 Galicia","2019M02",85.226,98.914,"<1",TRUE,0.5,2
+"12 Galicia","2019M03",92.222,98.844,"<1",TRUE,0.5,3
+"12 Galicia","2019M04",92.237,99.742,"<1",TRUE,0.5,4
+"12 Galicia","2019M05",95.894,100.056,"<1",TRUE,0.5,5
+"12 Galicia","2019M06",98.613,101.78,"1",FALSE,1,6
+"12 Galicia","2019M07",109.157,102.814,"<1",TRUE,0.5,7
+"12 Galicia","2019M08",107.522,102.772,"1",FALSE,1,8
+"12 Galicia","2019M09",97.479,100.624,"2",FALSE,2,9
+"12 Galicia","2019M10",99.262,100.305,"8",FALSE,8,10
+"12 Galicia","2019M11",97.776,100.903,"90",FALSE,90,11
+"12 Galicia","2019M12",116.641,102.016,"6",FALSE,6,12
+"12 Galicia","2020M01",101.253,100.202,"1",FALSE,1,1
+"12 Galicia","2020M02",88.903,99.799,"<1",TRUE,0.5,2
+"12 Galicia","2020M03",84.743,99.154,"<1",TRUE,0.5,3
+"12 Galicia","2020M04",71.039,98.62,"<1",TRUE,0.5,4
+"12 Galicia","2020M05",85.758,98.023,"<1",TRUE,0.5,5
+"12 Galicia","2020M06",99.567,99.173,"<1",TRUE,0.5,6
+"12 Galicia","2020M07",109.803,100.903,"1",FALSE,1,7
+"12 Galicia","2020M08",106.817,100.324,"1",FALSE,1,8
+"12 Galicia","2020M09",101.06,98.967,"1",FALSE,1,9
+"12 Galicia","2020M10",100.734,98.416,"10",FALSE,10,10
+"12 Galicia","2020M11",96.569,98.501,"62",FALSE,62,11
+"12 Galicia","2020M12",117.314,99.37,"2",FALSE,2,12
+"12 Galicia","2021M01",94.683,98.013,"1",FALSE,1,1
+"12 Galicia","2021M02",82.561,97.495,"<1",TRUE,0.5,2
+"12 Galicia","2021M03",100.968,98.008,"<1",TRUE,0.5,3
+"12 Galicia","2021M04",94.897,98.199,"<1",TRUE,0.5,4
+"12 Galicia","2021M05",94.214,98.887,"<1",TRUE,0.5,5
+"12 Galicia","2021M06",100.5,100.538,"<1",TRUE,0.5,6
+"12 Galicia","2021M07",109.004,102.031,"<1",TRUE,0.5,7
+"12 Galicia","2021M08",106.016,101.543,"<1",TRUE,0.5,8
+"12 Galicia","2021M09",99.426,100.773,"1",FALSE,1,9
+"12 Galicia","2021M10",99.342,100.448,"8",FALSE,8,10
+"12 Galicia","2021M11",101.124,101.378,"52",FALSE,52,11
+"12 Galicia","2021M12",117.264,102.687,"1",FALSE,1,12
+"12 Galicia","2022M01",97.809,101.947,"1",FALSE,1,1
+"12 Galicia","2022M02",86.534,100.947,"1",FALSE,1,2
+"12 Galicia","2022M03",94.542,100.375,"<1",TRUE,0.5,3
+"12 Galicia","2022M04",96.029,100.974,"<1",TRUE,0.5,4
+"12 Galicia","2022M05",96.703,101.804,"<1",TRUE,0.5,5
+"12 Galicia","2022M06",99.436,103.001,"<1",TRUE,0.5,6
+"12 Galicia","2022M07",107.242,105.063,"<1",TRUE,0.5,7
+"12 Galicia","2022M08",109.959,105.176,"1",FALSE,1,8
+"12 Galicia","2022M09",100.372,103.613,"2",FALSE,2,9
+"12 Galicia","2022M10",98.075,103.238,"7",FALSE,7,10
+"12 Galicia","2022M11",97.896,103.17,"57",FALSE,57,11
+"12 Galicia","2022M12",117.751,103.907,"1",FALSE,1,12
+"12 Galicia","2023M01",97.857,103.357,"1",FALSE,1,1
+"12 Galicia","2023M02",85.996,102.337,"<1",TRUE,0.5,2
+"12 Galicia","2023M03",95.463,102.478,"<1",TRUE,0.5,3
+"12 Galicia","2023M04",94.46,102.496,"<1",TRUE,0.5,4
+"12 Galicia","2023M05",98.621,102.975,"<1",TRUE,0.5,5
+"12 Galicia","2023M06",100.794,104.542,"<1",TRUE,0.5,6
+"12 Galicia","2023M07",107.585,106.225,"<1",TRUE,0.5,7
+"12 Galicia","2023M08",108.876,105.901,"<1",TRUE,0.5,8
+"12 Galicia","2023M09",100.242,105.088,"2",FALSE,2,9
+"12 Galicia","2023M10",97.098,104.006,"7",FALSE,7,10
+"12 Galicia","2023M11",99,103.808,"57",FALSE,57,11
+"12 Galicia","2023M12",117.394,104.385,"1",FALSE,1,12
+"12 Galicia","2024M01",99.811,103.292,"1",FALSE,1,1
+"12 Galicia","2024M02",88.43,102.239,"<1",TRUE,0.5,2
+"12 Galicia","2024M03",94.654,102.737,"<1",TRUE,0.5,3
+"12 Galicia","2024M04",96.561,102.696,"<1",TRUE,0.5,4
+"12 Galicia","2024M05",97.554,103.391,"<1",TRUE,0.5,5
+"12 Galicia","2024M06",98.633,104.38,"<1",TRUE,0.5,6
+"12 Galicia","2024M07",112.059,106.471,"<1",TRUE,0.5,7
+"12 Galicia","2024M08",112.528,105.479,"1",FALSE,1,8
+"12 Galicia","2024M09",100.119,104.473,"2",FALSE,2,9
+"12 Galicia","2024M10",101.649,104.103,"7",FALSE,7,10
+"12 Galicia","2024M11",100.911,104.623,"55",FALSE,55,11
+"12 Galicia","2024M12",121.576,105.14,"4",FALSE,4,12
+"12 Galicia","2025M01",100.776,103.746,"1",FALSE,1,1
+"12 Galicia","2025M02",88.587,103.517,"<1",TRUE,0.5,2
+"12 Galicia","2025M03",96.697,103.069,"<1",TRUE,0.5,3
+"12 Galicia","2025M04",99.533,102.974,"<1",TRUE,0.5,4
+"12 Galicia","2025M05",102.838,103.528,"<1",TRUE,0.5,5
+"12 Galicia","2025M06",103.92,105.347,"1",FALSE,1,6
+"12 Galicia","2025M07",115.819,107.475,"<1",TRUE,0.5,7
+"12 Galicia","2025M08",113.443,106.774,"1",FALSE,1,8
+"12 Galicia","2025M09",105.186,104.972,"1",FALSE,1,9
+"12 Galicia","2025M10",106.091,104.758,"6",FALSE,6,10
+"12 Galicia","2025M11",102.573,105.519,"56",FALSE,56,11
+"12 Galicia","2025M12",128.172,106.288,"3",FALSE,3,12
+"13 Madrid, Comunidad de","2015M01",86.714,94.859,"<1",TRUE,0.5,1
+"13 Madrid, Comunidad de","2015M02",72.7,95.027,"<1",TRUE,0.5,2
+"13 Madrid, Comunidad de","2015M03",78.863,94.961,"<1",TRUE,0.5,3
+"13 Madrid, Comunidad de","2015M04",77.126,95.534,"<1",TRUE,0.5,4
+"13 Madrid, Comunidad de","2015M05",81.314,95.572,"<1",TRUE,0.5,5
+"13 Madrid, Comunidad de","2015M06",81.98,96.281,"<1",TRUE,0.5,6
+"13 Madrid, Comunidad de","2015M07",86.543,96.715,"<1",TRUE,0.5,7
+"13 Madrid, Comunidad de","2015M08",68.039,96.666,"<1",TRUE,0.5,8
+"13 Madrid, Comunidad de","2015M09",81.672,96.2,"<1",TRUE,0.5,9
+"13 Madrid, Comunidad de","2015M10",86.946,96.884,"2",FALSE,2,10
+"13 Madrid, Comunidad de","2015M11",85.445,97.106,"60",FALSE,60,11
+"13 Madrid, Comunidad de","2015M12",105.518,98.234,"1",FALSE,1,12
+"13 Madrid, Comunidad de","2016M01",92.421,96.405,"<1",TRUE,0.5,1
+"13 Madrid, Comunidad de","2016M02",80.961,96.15,"<1",TRUE,0.5,2
+"13 Madrid, Comunidad de","2016M03",83.084,96.426,"<1",TRUE,0.5,3
+"13 Madrid, Comunidad de","2016M04",85.666,97.107,"<1",TRUE,0.5,4
+"13 Madrid, Comunidad de","2016M05",86.113,96.622,"<1",TRUE,0.5,5
+"13 Madrid, Comunidad de","2016M06",89.321,97.757,"<1",TRUE,0.5,6
+"13 Madrid, Comunidad de","2016M07",91.193,98.3,"<1",TRUE,0.5,7
+"13 Madrid, Comunidad de","2016M08",72.614,98.16,"<1",TRUE,0.5,8
+"13 Madrid, Comunidad de","2016M09",86.222,97.844,"1",FALSE,1,9
+"13 Madrid, Comunidad de","2016M10",88.548,98.012,"3",FALSE,3,10
+"13 Madrid, Comunidad de","2016M11",90.168,98.574,"88",FALSE,88,11
+"13 Madrid, Comunidad de","2016M12",108.715,99.971,"1",FALSE,1,12
+"13 Madrid, Comunidad de","2017M01",94.898,98.055,"1",FALSE,1,1
+"13 Madrid, Comunidad de","2017M02",80.051,97.844,"1",FALSE,1,2
+"13 Madrid, Comunidad de","2017M03",88.169,98.207,"1",FALSE,1,3
+"13 Madrid, Comunidad de","2017M04",84.197,98.585,"1",FALSE,1,4
+"13 Madrid, Comunidad de","2017M05",89.901,98.379,"1",FALSE,1,5
+"13 Madrid, Comunidad de","2017M06",93.074,99.706,"1",FALSE,1,6
+"13 Madrid, Comunidad de","2017M07",94.137,99.161,"1",FALSE,1,7
+"13 Madrid, Comunidad de","2017M08",74.877,98.665,"1",FALSE,1,8
+"13 Madrid, Comunidad de","2017M09",88.693,98.76,"2",FALSE,2,9
+"13 Madrid, Comunidad de","2017M10",88.213,99.079,"5",FALSE,5,10
+"13 Madrid, Comunidad de","2017M11",95.73,100.097,"100",FALSE,100,11
+"13 Madrid, Comunidad de","2017M12",113.939,102.112,"1",FALSE,1,12
+"13 Madrid, Comunidad de","2018M01",98.404,99.637,"1",FALSE,1,1
+"13 Madrid, Comunidad de","2018M02",82.772,99.285,"<1",TRUE,0.5,2
+"13 Madrid, Comunidad de","2018M03",89.01,99.738,"<1",TRUE,0.5,3
+"13 Madrid, Comunidad de","2018M04",87.066,99.961,"<1",TRUE,0.5,4
+"13 Madrid, Comunidad de","2018M05",89.723,99.924,"<1",TRUE,0.5,5
+"13 Madrid, Comunidad de","2018M06",93.684,101.005,"1",FALSE,1,6
+"13 Madrid, Comunidad de","2018M07",94.814,100.958,"<1",TRUE,0.5,7
+"13 Madrid, Comunidad de","2018M08",76.221,100.599,"1",FALSE,1,8
+"13 Madrid, Comunidad de","2018M09",87.036,100.594,"1",FALSE,1,9
+"13 Madrid, Comunidad de","2018M10",92.995,101,"8",FALSE,8,10
+"13 Madrid, Comunidad de","2018M11",97.776,101.938,"93",FALSE,93,11
+"13 Madrid, Comunidad de","2018M12",114.278,102.837,"1",FALSE,1,12
+"13 Madrid, Comunidad de","2019M01",101.166,100.931,"1",FALSE,1,1
+"13 Madrid, Comunidad de","2019M02",84.37,100.588,"<1",TRUE,0.5,2
+"13 Madrid, Comunidad de","2019M03",92.535,100.573,"<1",TRUE,0.5,3
+"13 Madrid, Comunidad de","2019M04",89.309,100.576,"<1",TRUE,0.5,4
+"13 Madrid, Comunidad de","2019M05",94.928,100.958,"<1",TRUE,0.5,5
+"13 Madrid, Comunidad de","2019M06",97.185,101.91,"1",FALSE,1,6
+"13 Madrid, Comunidad de","2019M07",101.303,101.977,"<1",TRUE,0.5,7
+"13 Madrid, Comunidad de","2019M08",79.699,101.671,"1",FALSE,1,8
+"13 Madrid, Comunidad de","2019M09",93.77,101.736,"2",FALSE,2,9
+"13 Madrid, Comunidad de","2019M10",97.37,102.258,"7",FALSE,7,10
+"13 Madrid, Comunidad de","2019M11",100.247,103.42,"86",FALSE,86,11
+"13 Madrid, Comunidad de","2019M12",119.106,104.046,"7",FALSE,7,12
+"13 Madrid, Comunidad de","2020M01",102.841,102.016,"1",FALSE,1,1
+"13 Madrid, Comunidad de","2020M02",90.567,101.172,"<1",TRUE,0.5,2
+"13 Madrid, Comunidad de","2020M03",78.409,99.885,"<1",TRUE,0.5,3
+"13 Madrid, Comunidad de","2020M04",63.1,97.237,"<1",TRUE,0.5,4
+"13 Madrid, Comunidad de","2020M05",79.604,96.74,"<1",TRUE,0.5,5
+"13 Madrid, Comunidad de","2020M06",98.57,97.856,"1",FALSE,1,6
+"13 Madrid, Comunidad de","2020M07",99.677,98.295,"1",FALSE,1,7
+"13 Madrid, Comunidad de","2020M08",81.719,98.222,"1",FALSE,1,8
+"13 Madrid, Comunidad de","2020M09",94.382,98.086,"2",FALSE,2,9
+"13 Madrid, Comunidad de","2020M10",98.561,98.527,"9",FALSE,9,10
+"13 Madrid, Comunidad de","2020M11",100.992,98.941,"67",FALSE,67,11
+"13 Madrid, Comunidad de","2020M12",123.533,99.601,"2",FALSE,2,12
+"13 Madrid, Comunidad de","2021M01",96.837,98.088,"1",FALSE,1,1
+"13 Madrid, Comunidad de","2021M02",88.833,98.113,"1",FALSE,1,2
+"13 Madrid, Comunidad de","2021M03",98.886,98.083,"1",FALSE,1,3
+"13 Madrid, Comunidad de","2021M04",93.812,98.206,"<1",TRUE,0.5,4
+"13 Madrid, Comunidad de","2021M05",99.522,99.083,"<1",TRUE,0.5,5
+"13 Madrid, Comunidad de","2021M06",103.429,99.963,"1",FALSE,1,6
+"13 Madrid, Comunidad de","2021M07",100.607,101.32,"1",FALSE,1,7
+"13 Madrid, Comunidad de","2021M08",82.135,100.935,"1",FALSE,1,8
+"13 Madrid, Comunidad de","2021M09",98.929,100.736,"2",FALSE,2,9
+"13 Madrid, Comunidad de","2021M10",102.544,100.872,"7",FALSE,7,10
+"13 Madrid, Comunidad de","2021M11",110.062,101.969,"57",FALSE,57,11
+"13 Madrid, Comunidad de","2021M12",124.404,102.634,"2",FALSE,2,12
+"13 Madrid, Comunidad de","2022M01",105.98,101.498,"1",FALSE,1,1
+"13 Madrid, Comunidad de","2022M02",92.713,100.638,"1",FALSE,1,2
+"13 Madrid, Comunidad de","2022M03",99.52,100.306,"<1",TRUE,0.5,3
+"13 Madrid, Comunidad de","2022M04",96.914,99.977,"<1",TRUE,0.5,4
+"13 Madrid, Comunidad de","2022M05",105.146,100.844,"<1",TRUE,0.5,5
+"13 Madrid, Comunidad de","2022M06",106.525,101.708,"<1",TRUE,0.5,6
+"13 Madrid, Comunidad de","2022M07",102.604,103.245,"1",FALSE,1,7
+"13 Madrid, Comunidad de","2022M08",86.473,102.053,"1",FALSE,1,8
+"13 Madrid, Comunidad de","2022M09",101.192,102.407,"2",FALSE,2,9
+"13 Madrid, Comunidad de","2022M10",104.641,101.737,"6",FALSE,6,10
+"13 Madrid, Comunidad de","2022M11",109.732,101.807,"57",FALSE,57,11
+"13 Madrid, Comunidad de","2022M12",127.2,102.935,"1",FALSE,1,12
+"13 Madrid, Comunidad de","2023M01",111.617,102.179,"1",FALSE,1,1
+"13 Madrid, Comunidad de","2023M02",93.652,101.617,"<1",TRUE,0.5,2
+"13 Madrid, Comunidad de","2023M03",109.239,101.857,"<1",TRUE,0.5,3
+"13 Madrid, Comunidad de","2023M04",104.842,102.353,"<1",TRUE,0.5,4
+"13 Madrid, Comunidad de","2023M05",113.133,102.413,"<1",TRUE,0.5,5
+"13 Madrid, Comunidad de","2023M06",116.556,103.908,"<1",TRUE,0.5,6
+"13 Madrid, Comunidad de","2023M07",110.02,105.023,"<1",TRUE,0.5,7
+"13 Madrid, Comunidad de","2023M08",88.861,104.296,"1",FALSE,1,8
+"13 Madrid, Comunidad de","2023M09",103.575,105.761,"2",FALSE,2,9
+"13 Madrid, Comunidad de","2023M10",107.899,106.071,"7",FALSE,7,10
+"13 Madrid, Comunidad de","2023M11",114.692,107.337,"59",FALSE,59,11
+"13 Madrid, Comunidad de","2023M12",126.946,108.777,"2",FALSE,2,12
+"13 Madrid, Comunidad de","2024M01",112.992,107.567,"1",FALSE,1,1
+"13 Madrid, Comunidad de","2024M02",98.42,107.545,"<1",TRUE,0.5,2
+"13 Madrid, Comunidad de","2024M03",101.63,107.608,"<1",TRUE,0.5,3
+"13 Madrid, Comunidad de","2024M04",105.892,107.493,"<1",TRUE,0.5,4
+"13 Madrid, Comunidad de","2024M05",107.905,108.333,"<1",TRUE,0.5,5
+"13 Madrid, Comunidad de","2024M06",109.637,108.148,"1",FALSE,1,6
+"13 Madrid, Comunidad de","2024M07",108.758,109.309,"1",FALSE,1,7
+"13 Madrid, Comunidad de","2024M08",88.704,108.171,"1",FALSE,1,8
+"13 Madrid, Comunidad de","2024M09",105.449,109.05,"2",FALSE,2,9
+"13 Madrid, Comunidad de","2024M10",112.625,109.636,"7",FALSE,7,10
+"13 Madrid, Comunidad de","2024M11",114.396,111.496,"58",FALSE,58,11
+"13 Madrid, Comunidad de","2024M12",131.59,111.678,"5",FALSE,5,12
+"13 Madrid, Comunidad de","2025M01",113.59,109.637,"1",FALSE,1,1
+"13 Madrid, Comunidad de","2025M02",97.942,108.758,"<1",TRUE,0.5,2
+"13 Madrid, Comunidad de","2025M03",108.274,109.013,"<1",TRUE,0.5,3
+"13 Madrid, Comunidad de","2025M04",106.914,109.34,"<1",TRUE,0.5,4
+"13 Madrid, Comunidad de","2025M05",111.6,109.761,"<1",TRUE,0.5,5
+"13 Madrid, Comunidad de","2025M06",115.126,110.638,"1",FALSE,1,6
+"13 Madrid, Comunidad de","2025M07",112.693,111.587,"1",FALSE,1,7
+"13 Madrid, Comunidad de","2025M08",91.584,110.271,"1",FALSE,1,8
+"13 Madrid, Comunidad de","2025M09",111.062,109.949,"2",FALSE,2,9
+"13 Madrid, Comunidad de","2025M10",116.061,109.926,"7",FALSE,7,10
+"13 Madrid, Comunidad de","2025M11",119.652,111.711,"64",FALSE,64,11
+"13 Madrid, Comunidad de","2025M12",136.58,112.438,"4",FALSE,4,12
+"16 País Vasco","2015M01",104.372,95.26,"0",FALSE,0,1
+"16 País Vasco","2015M02",88.148,94.591,"0",FALSE,0,2
+"16 País Vasco","2015M03",94.107,94.809,"0",FALSE,0,3
+"16 País Vasco","2015M04",91.667,95.296,"0",FALSE,0,4
+"16 País Vasco","2015M05",95.773,95.428,"0",FALSE,0,5
+"16 País Vasco","2015M06",95.848,96.483,"0",FALSE,0,6
+"16 País Vasco","2015M07",104.46,96.646,"<1",TRUE,0.5,7
+"16 País Vasco","2015M08",85.754,96.843,"0",FALSE,0,8
+"16 País Vasco","2015M09",97.739,96.805,"<1",TRUE,0.5,9
+"16 País Vasco","2015M10",100.543,96.933,"3",FALSE,3,10
+"16 País Vasco","2015M11",93.95,97.954,"62",FALSE,62,11
+"16 País Vasco","2015M12",120.534,99.018,"1",FALSE,1,12
+"16 País Vasco","2016M01",104.018,97.22,"<1",TRUE,0.5,1
+"16 País Vasco","2016M02",92.151,96.184,"0",FALSE,0,2
+"16 País Vasco","2016M03",94.918,96.573,"0",FALSE,0,3
+"16 País Vasco","2016M04",98.955,96.76,"<1",TRUE,0.5,4
+"16 País Vasco","2016M05",99.263,96.842,"<1",TRUE,0.5,5
+"16 País Vasco","2016M06",99.362,98.43,"<1",TRUE,0.5,6
+"16 País Vasco","2016M07",105.4,98.276,"<1",TRUE,0.5,7
+"16 País Vasco","2016M08",89.886,98.542,"0",FALSE,0,8
+"16 País Vasco","2016M09",99.03,98.493,"1",FALSE,1,9
+"16 País Vasco","2016M10",99.095,98.345,"4",FALSE,4,10
+"16 País Vasco","2016M11",98.105,99.268,"85",FALSE,85,11
+"16 País Vasco","2016M12",120.729,100.675,"1",FALSE,1,12
+"16 País Vasco","2017M01",103.263,99.137,"1",FALSE,1,1
+"16 País Vasco","2017M02",88.596,97.461,"<1",TRUE,0.5,2
+"16 País Vasco","2017M03",99.633,97.542,"<1",TRUE,0.5,3
+"16 País Vasco","2017M04",94.114,97.444,"0",FALSE,0,4
+"16 País Vasco","2017M05",101.34,97.841,"<1",TRUE,0.5,5
+"16 País Vasco","2017M06",101.464,99.422,"<1",TRUE,0.5,6
+"16 País Vasco","2017M07",103.973,98.957,"<1",TRUE,0.5,7
+"16 País Vasco","2017M08",88.09,98.913,"1",FALSE,1,8
+"16 País Vasco","2017M09",100.002,98.973,"2",FALSE,2,9
+"16 País Vasco","2017M10",96.769,98.617,"6",FALSE,6,10
+"16 País Vasco","2017M11",99.78,99.237,"97",FALSE,97,11
+"16 País Vasco","2017M12",119.788,99.979,"2",FALSE,2,12
+"16 País Vasco","2018M01",105.899,98.28,"1",FALSE,1,1
+"16 País Vasco","2018M02",91.6,97.607,"<1",TRUE,0.5,2
+"16 País Vasco","2018M03",99.957,97.981,"0",FALSE,0,3
+"16 País Vasco","2018M04",96.256,98.186,"0",FALSE,0,4
+"16 País Vasco","2018M05",101.719,98.767,"<1",TRUE,0.5,5
+"16 País Vasco","2018M06",103.454,99.989,"1",FALSE,1,6
+"16 País Vasco","2018M07",103.979,99.838,"<1",TRUE,0.5,7
+"16 País Vasco","2018M08",89.533,99.338,"<1",TRUE,0.5,8
+"16 País Vasco","2018M09",96.007,99.266,"1",FALSE,1,9
+"16 País Vasco","2018M10",101.935,99.182,"8",FALSE,8,10
+"16 País Vasco","2018M11",102.344,99.885,"100",FALSE,100,11
+"16 País Vasco","2018M12",119.329,101.21,"1",FALSE,1,12
+"16 País Vasco","2019M01",107.587,99.784,"1",FALSE,1,1
+"16 País Vasco","2019M02",92.214,99.053,"<1",TRUE,0.5,2
+"16 País Vasco","2019M03",100.113,98.937,"<1",TRUE,0.5,3
+"16 País Vasco","2019M04",96.535,98.838,"<1",TRUE,0.5,4
+"16 País Vasco","2019M05",103.688,99.219,"<1",TRUE,0.5,5
+"16 País Vasco","2019M06",103.284,100.259,"1",FALSE,1,6
+"16 País Vasco","2019M07",108.578,100.41,"1",FALSE,1,7
+"16 País Vasco","2019M08",90.259,99.725,"1",FALSE,1,8
+"16 País Vasco","2019M09",98.265,99.61,"2",FALSE,2,9
+"16 País Vasco","2019M10",101.938,99.288,"7",FALSE,7,10
+"16 País Vasco","2019M11",104.437,99.91,"99",FALSE,99,11
+"16 País Vasco","2019M12",121.623,101.016,"6",FALSE,6,12
+"16 País Vasco","2020M01",108.029,99.698,"1",FALSE,1,1
+"16 País Vasco","2020M02",97.375,99.113,"<1",TRUE,0.5,2
+"16 País Vasco","2020M03",86.714,99.017,"<1",TRUE,0.5,3
+"16 País Vasco","2020M04",70.637,97.516,"<1",TRUE,0.5,4
+"16 País Vasco","2020M05",86.285,97.02,"<1",TRUE,0.5,5
+"16 País Vasco","2020M06",104.143,98.723,"<1",TRUE,0.5,6
+"16 País Vasco","2020M07",110.819,99.002,"<1",TRUE,0.5,7
+"16 País Vasco","2020M08",91.79,97.989,"1",FALSE,1,8
+"16 País Vasco","2020M09",99.045,97.726,"1",FALSE,1,9
+"16 País Vasco","2020M10",103.21,97.911,"9",FALSE,9,10
+"16 País Vasco","2020M11",102.969,98.222,"65",FALSE,65,11
+"16 País Vasco","2020M12",124.504,99.452,"2",FALSE,2,12
+"16 País Vasco","2021M01",100.078,98.548,"1",FALSE,1,1
+"16 País Vasco","2021M02",88.16,97.884,"1",FALSE,1,2
+"16 País Vasco","2021M03",104.695,98.355,"<1",TRUE,0.5,3
+"16 País Vasco","2021M04",94.004,99.032,"<1",TRUE,0.5,4
+"16 País Vasco","2021M05",98.655,99.353,"<1",TRUE,0.5,5
+"16 País Vasco","2021M06",103.284,100.821,"1",FALSE,1,6
+"16 País Vasco","2021M07",105.746,101.114,"<1",TRUE,0.5,7
+"16 País Vasco","2021M08",86.673,100.002,"<1",TRUE,0.5,8
+"16 País Vasco","2021M09",95.948,100.419,"1",FALSE,1,9
+"16 País Vasco","2021M10",98.308,100.395,"8",FALSE,8,10
+"16 País Vasco","2021M11",105.942,101.504,"58",FALSE,58,11
+"16 País Vasco","2021M12",118.509,102.573,"2",FALSE,2,12
+"16 País Vasco","2022M01",99.515,101.348,"1",FALSE,1,1
+"16 País Vasco","2022M02",90.444,100.525,"1",FALSE,1,2
+"16 País Vasco","2022M03",100.803,100.762,"<1",TRUE,0.5,3
+"16 País Vasco","2022M04",93.607,100.405,"<1",TRUE,0.5,4
+"16 País Vasco","2022M05",99.42,100.81,"<1",TRUE,0.5,5
+"16 País Vasco","2022M06",101.915,102.619,"<1",TRUE,0.5,6
+"16 País Vasco","2022M07",100.901,102.687,"<1",TRUE,0.5,7
+"16 País Vasco","2022M08",87.914,102.099,"1",FALSE,1,8
+"16 País Vasco","2022M09",95.363,102.683,"1",FALSE,1,9
+"16 País Vasco","2022M10",96.065,102.83,"7",FALSE,7,10
+"16 País Vasco","2022M11",98.533,103.157,"60",FALSE,60,11
+"16 País Vasco","2022M12",119.048,103.861,"2",FALSE,2,12
+"16 País Vasco","2023M01",101.726,102.742,"1",FALSE,1,1
+"16 País Vasco","2023M02",90.555,101.509,"<1",TRUE,0.5,2
+"16 País Vasco","2023M03",101.298,101.943,"<1",TRUE,0.5,3
+"16 País Vasco","2023M04",91.573,102.338,"<1",TRUE,0.5,4
+"16 País Vasco","2023M05",100.821,102.623,"<1",TRUE,0.5,5
+"16 País Vasco","2023M06",104.084,103.902,"<1",TRUE,0.5,6
+"16 País Vasco","2023M07",100.678,103.995,"<1",TRUE,0.5,7
+"16 País Vasco","2023M08",89.907,103.39,"<1",TRUE,0.5,8
+"16 País Vasco","2023M09",96.221,103.543,"1",FALSE,1,9
+"16 País Vasco","2023M10",98.002,103.178,"7",FALSE,7,10
+"16 País Vasco","2023M11",103.237,103.423,"62",FALSE,62,11
+"16 País Vasco","2023M12",119.47,104.381,"2",FALSE,2,12
+"16 País Vasco","2024M01",103.004,102.99,"1",FALSE,1,1
+"16 País Vasco","2024M02",93.863,101.905,"<1",TRUE,0.5,2
+"16 País Vasco","2024M03",98.029,102.326,"<1",TRUE,0.5,3
+"16 País Vasco","2024M04",97.337,102.358,"<1",TRUE,0.5,4
+"16 País Vasco","2024M05",102.724,102.571,"0",FALSE,0,5
+"16 País Vasco","2024M06",101.251,104.072,"1",FALSE,1,6
+"16 País Vasco","2024M07",105.779,104.861,"<1",TRUE,0.5,7
+"16 País Vasco","2024M08",94.081,104.942,"1",FALSE,1,8
+"16 País Vasco","2024M09",100.193,104.747,"2",FALSE,2,9
+"16 País Vasco","2024M10",104.41,104.777,"8",FALSE,8,10
+"16 País Vasco","2024M11",107.067,105.349,"57",FALSE,57,11
+"16 País Vasco","2024M12",122.997,105.264,"5",FALSE,5,12
+"16 País Vasco","2025M01",107.134,103.981,"1",FALSE,1,1
+"16 País Vasco","2025M02",96.377,102.896,"<1",TRUE,0.5,2
+"16 País Vasco","2025M03",104.525,102.948,"<1",TRUE,0.5,3
+"16 País Vasco","2025M04",101.92,102.89,"<1",TRUE,0.5,4
+"16 País Vasco","2025M05",108.725,103.215,"<1",TRUE,0.5,5
+"16 País Vasco","2025M06",107.53,104.94,"<1",TRUE,0.5,6
+"16 País Vasco","2025M07",112.45,105.065,"1",FALSE,1,7
+"16 País Vasco","2025M08",97.397,104.993,"1",FALSE,1,8
+"16 País Vasco","2025M09",108.279,103.469,"2",FALSE,2,9
+"16 País Vasco","2025M10",111.77,103.469,"7",FALSE,7,10
+"16 País Vasco","2025M11",108.697,103.7,"56",FALSE,56,11
+"16 País Vasco","2025M12",130.853,104.292,"3",FALSE,3,12
