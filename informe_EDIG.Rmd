@@ -1,0 +1,536 @@
+---
+title: "Black Friday y comercio minorista en España"
+subtitle: "Análisis económico con datos de panel y pronóstico de ventas minoristas (2015–2025)"
+author: "María López Tabellion"
+date: "22 de diciembre de 2026"
+output:
+  pdf_document:
+    toc: true
+    number_sections: true
+    fig_caption: true
+fontsize: 11pt
+lang: es-ES
+header-includes:
+  - \usepackage{float}
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE,
+                      fig.align = "center", out.width = "88%")
+library(plm)
+library(forecast)
+
+ruta_panel <- "data/processed/panel_black_friday.csv"
+stopifnot(file.exists(ruta_panel))
+panel <- read.csv(ruta_panel, stringsAsFactors = FALSE)
+panel <- panel[order(panel$comunidad, panel$periodo), ]
+stopifnot(nrow(panel) == 1056, length(unique(panel$comunidad)) == 8,
+          !anyNA(panel),
+          anyDuplicated(panel[c("comunidad", "periodo")]) == 0)
+
+variables <- c("ventas", "ocupacion", "interes_bf_num")
+```
+
+# Resumen
+
+Este trabajo estudia la evolución mensual del comercio minorista en ocho comunidades autónomas españolas entre enero de 2015 y diciembre de 2025. Se combinan índices de ventas y ocupación del Instituto Nacional de Estadística (INE) con el interés de búsqueda del término *Black Friday* en Google Trends. Primero se presenta un análisis descriptivo y se comparan especificaciones econométricas de datos de panel mediante `plm`. Después se analiza la serie mensual de ventas de Madrid y se comparan pronósticos obtenidos con `forecast`, incluyendo validación temporal, ventanas deslizantes y descomposición estacional.
+
+La pregunta económica principal es: **¿cómo se relacionan las ventas minoristas con la ocupación y el interés digital por Black Friday, una vez consideradas las diferencias territoriales y la estacionalidad?** Como segunda cuestión, se estudia **qué método permite pronosticar con mayor precisión las ventas mensuales de Madrid**.
+
+Los resultados muestran una asociación positiva entre los índices de ocupación y ventas minoristas. En cambio, la relación entre el interés digital por Black Friday y las ventas depende de la especificación econométrica, y su interpretación está limitada por la autocorrelación de los residuos. En el análisis predictivo de Madrid, el modelo de regresión temporal con tendencia lineal y estacionalidad presenta el menor error de pronóstico fuera de muestra (RMSE = 2,504), sin que la corrección autorregresiva AR(1) consiga mejorar este resultado.
+
+# Introducción y planteamiento económico
+
+El análisis de la economía digital permite estudiar si las señales de comportamiento de los consumidores observadas en Internet se relacionan con indicadores económicos convencionales. En este trabajo se utiliza el interés relativo por el término *Black Friday* como indicador de atención digital, y se estudia su asociación con las ventas minoristas. El índice de ocupación se introduce como una variable adicional que aproxima la evolución de la actividad del sector. Los tres indicadores describen dimensiones diferentes y no deben equipararse: búsqueda de información, ventas y empleo no son la misma magnitud.
+
+La cuestión central es **si existe una asociación contemporánea entre el interés por Black Friday y las ventas minoristas una vez controlados, en la medida posible, la ocupación, las diferencias entre comunidades y los patrones temporales**. Como objetivo complementario, se analiza qué especificación pronostica con mayor precisión la evolución mensual de las ventas de Madrid. La evaluación predictiva se realiza con el historial de ventas; no se atribuirá a Google Trends una mejora de predicción que no se haya contrastado directamente.
+
+Se formulan tres **hipótesis de trabajo**, cuya comprobación es empírica y no causal:
+
+1. **H1 (actividad):** existe una asociación positiva entre los índices de ocupación y ventas minoristas.
+2. **H2 (interés digital):** una vez incorporados los controles, el índice de búsquedas de Black Friday podría aportar información relacionada con las ventas mensuales. El signo y su significación se determinarán con los datos.
+3. **H3 (predicción):** una regresión temporal que incorpore tendencia y estacionalidad puede mejorar el pronóstico frente a una referencia estacional ingenua; se comprobará fuera de la muestra de entrenamiento.
+
+El diseño combina **análisis descriptivo**, **estimación econométrica de panel** y **evaluación de pronósticos**. Las relaciones estimadas son asociativas. Ni los contrastes de panel ni las correlaciones identifican por sí mismos efectos causales de una campaña comercial.
+
+# Datos y preparación
+
+## Fuentes y unidades de observación
+
+Se utilizan los archivos `ine_ventas.csv` e `ine_ocupacion.csv` del INE, y ocho series regionales descargadas de Google Trends, todas con periodicidad mensual. Las comunidades consideradas son Andalucía, Aragón, Castilla y León, Cataluña, Comunitat Valenciana, Galicia, Comunidad de Madrid y País Vasco.
+
+- Índice de ventas: <https://www.ine.es/jaxiT3/Tabla.htm?t=60111>
+- Índice de ocupación: <https://www.ine.es/jaxiT3/Tabla.htm?t=60120>
+- Interés de búsqueda: [Google Trends — Black Friday, Madrid, 2015–2025](https://trends.google.com/trends/explore?date=2015-01-01%202025-12-31&geo=ES-MD&q=black%20friday&hl=es). Las consultas regionales equivalentes se descargaron por separado; los archivos originales se adjuntan.
+
+La unidad de observación es la combinación **comunidad autónoma–mes**. Se analizan 8 regiones durante 132 meses, entre enero de 2015 y diciembre de 2025, formando un panel equilibrado. Las ocho comunidades se seleccionaron intencionadamente para ampliar la cobertura territorial frente a la fase inicial de dos regiones; **no constituyen una muestra aleatoria** de las diecisiete comunidades del fichero original.
+
+La variable dependiente del modelo de panel es `ventas` (índice de ventas del comercio minorista). Las variables explicativas son `ocupacion` (índice de ocupación del sector) e `interes_bf_num` (índice relativo de búsquedas). Las variables `comunidad`, `periodo` y `mes` identifican la unidad territorial, el tiempo y el componente mensual. Las variables de ventas y ocupación son **índices**, no euros ni trabajadores; sus diferencias se expresarán en **puntos del índice**, no en diferencias de facturación o empleo absoluto.
+
+**Tratamiento de los precios.** La variable de ventas procede de la tabla 60111 del Instituto Nacional de Estadística, correspondiente a los índices de cifra de negocios del comercio minorista por comunidades autónomas a precios constantes. Por tanto, la serie ya elimina el efecto de las variaciones de precios y permite analizar la evolución real de las ventas. No es necesario aplicar una deflactación adicional. No obstante, se trata de un índice y no de una magnitud monetaria absoluta.
+
+## Construcción y controles de calidad
+
+El procesamiento reproducible se encuentra en `scripts/preparar_datos.R`. Se unificaron los formatos temporales, se combinaron las fuentes por comunidad y mes y se verificó la ausencia de registros duplicados y de valores ausentes.
+
+```{r dimensiones}
+calidad <- data.frame(
+  Comprobacion = c("Comunidades", "Meses", "Observaciones", "Duplicados comunidad-mes", "Valores ausentes"),
+  Resultado = c(length(unique(panel$comunidad)), length(unique(panel$periodo)),
+                nrow(panel), anyDuplicated(panel[c("comunidad", "periodo")]), sum(is.na(panel)))
+)
+knitr::kable(calidad, caption = "Controles de calidad del panel procesado")
+```
+
+Google Trends presenta valores originales como `<1`, que se han aproximado **provisionalmente** por `0.5` para permitir cálculos numéricos. Se preservan el valor original (`interes_bf`) y un indicador (`interes_bf_menor1`) para comprobar la sensibilidad de los resultados a esta aproximación. Como las series regionales se descargaron y normalizaron por separado, los índices de búsqueda no representan volúmenes absolutos directamente comparables entre comunidades.
+
+En particular, un valor de 80 en una región **no equivale a ochenta búsquedas** ni permite comparar volúmenes absolutos entre territorios. Tampoco interpretamos un registro `<1` como ausencia de búsquedas. El reemplazo provisional por 0,5 representa el punto medio del intervalo informado, no una observación exacta. La sensibilidad de los coeficientes a esta decisión se examina posteriormente mediante tres valores alternativos de sustitución: 0, 0,5 y 0,99.
+
+# Análisis descriptivo
+
+## Estadísticos generales
+
+```{r estadisticos}
+tabla_resumen <- data.frame(
+  Variable = c("Ventas", "Ocupación", "Interés Black Friday"),
+  Media = sapply(panel[variables], mean),
+  Mediana = sapply(panel[variables], median),
+  Minimo = sapply(panel[variables], min),
+  Maximo = sapply(panel[variables], max),
+  row.names = NULL
+)
+tabla_resumen[-1] <- lapply(tabla_resumen[-1], round, digits = 3)
+knitr::kable(tabla_resumen, caption = "Estadísticos descriptivos generales")
+```
+
+La diferencia entre la media y la mediana del índice de búsquedas refleja una distribución fuertemente asimétrica: muchos meses presentan valores muy reducidos, mientras que noviembre concentra picos elevados. En cambio, ventas y ocupación se distribuyen en escalas próximas a 100. Por ello, comparar numéricamente sus medias no supone equiparar unidades económicas. La aproximación de valores `<1` influye en la distribución de interés digital y se considera una limitación.
+
+## Estadísticos por comunidad
+
+```{r medias-regionales}
+medias_regionales <- aggregate(panel[variables],
+                              by = list(Comunidad = panel$comunidad),
+                              FUN = mean)
+medias_regionales[-1] <- lapply(medias_regionales[-1], round, 2)
+knitr::kable(medias_regionales,
+             caption = "Medias de los índices durante 2015–2025 por comunidad")
+```
+
+Las diferencias entre medias de los índices representan trayectorias relativas respecto a su escala, no un ranking de volumen económico o de búsquedas entre comunidades.
+
+## Relación entre variables
+
+```{r correlaciones}
+cor_reg <- do.call(rbind, lapply(split(panel, panel$comunidad), function(d) {
+  c(`Ventas-Ocupación` = cor(d$ventas, d$ocupacion),
+    `Ventas-Interés` = cor(d$ventas, d$interes_bf_num),
+    `Ocupación-Interés` = cor(d$ocupacion, d$interes_bf_num))
+}))
+knitr::kable(round(cor_reg, 3), caption = "Correlaciones de Pearson por comunidad")
+```
+
+Las correlaciones entre ventas y ocupación son positivas en las ocho comunidades, con valores que oscilan aproximadamente entre 0,35 y 0,72. Por el contrario, las correlaciones contemporáneas entre ventas e interés por Black Friday son reducidas: algunas son ligeramente positivas y otras negativas. Este contraste es coherente con la diferencia entre una serie de ventas con tendencia y patrones estacionales diversos y un índice de búsquedas con picos concentrados en noviembre.
+
+Las correlaciones simples **no implican causalidad**, pueden verse afectadas por tendencias compartidas y no aíslan el efecto de la estacionalidad. Tampoco descartan relaciones específicas por periodo o dependencias con retrasos temporales.
+
+## Evolución y estacionalidad
+
+```{r grafico-ventas, fig.cap="Evolución mensual del índice de ventas en las ocho comunidades.", out.width="73%", fig.pos="H"}
+knitr::include_graphics("figures/evolucion_ventas_8_regiones.png")
+```
+
+En las ventas se aprecian oscilaciones anuales, variación territorial y una caída extraordinaria alrededor de 2020. Los gráficos de medias mensuales muestran que diciembre presenta índices de ventas elevados en todas las regiones, mientras que los patrones estivales difieren según la comunidad.
+
+```{r grafico-estacionalidad-ventas, fig.cap="Perfil mensual medio del índice de ventas por comunidad (2015–2025).", out.width="73%", fig.pos="H"}
+knitr::include_graphics("figures/estacionalidad_ventas_8_regiones.png")
+```
+
+```{r grafico-estacionalidad-bf, fig.cap="Perfil mensual medio del interés digital por Black Friday por comunidad.", out.width="73%", fig.pos="H"}
+knitr::include_graphics("figures/estacionalidad_interes_bf_num_8_regiones.png")
+```
+
+El interés por Black Friday se concentra fuertemente en noviembre, mientras que **diciembre presenta el mayor promedio mensual de ventas en las ocho comunidades**. Esta divergencia puede observarse directamente comparando octubre, noviembre y diciembre, sin confundirla con una estimación causal del efecto de Black Friday.
+
+```{r meses-clave}
+meses_clave <- t(vapply(split(panel, panel$comunidad), function(d) {
+  c(Octubre = mean(d$ventas[d$mes == 10]),
+    Noviembre = mean(d$ventas[d$mes == 11]),
+    Diciembre = mean(d$ventas[d$mes == 12]))
+}, numeric(3)))
+knitr::kable(round(meses_clave, 2),
+             caption = "Índice medio de ventas en octubre, noviembre y diciembre")
+```
+
+Estos valores no demuestran ausencia de efecto de Black Friday: las ventas agregan distintas actividades, los niveles mensuales incorporan tendencia y otras pautas estacionales, y no disponemos de una identificación causal del efecto de la campaña.
+
+## Perturbación extraordinaria alrededor de 2020
+
+La evolución temporal muestra una caída pronunciada del índice de ventas alrededor de 2020 y una alteración en la ocupación de magnitud distinta según la comunidad. Esta perturbación merece registrarse porque puede influir tanto en las estimaciones como en los errores de los pronósticos. La figura permite identificarla descriptivamente, pero los datos de este estudio no permiten atribuir causalmente toda la variación a un único acontecimiento.
+
+```{r grafico-ocupacion, fig.cap="Evolución mensual del índice de ocupación en las ocho comunidades.", out.width="73%", fig.pos="H"}
+knitr::include_graphics("figures/evolucion_ocupacion_8_regiones.png")
+```
+
+# Modelos econométricos de datos de panel
+
+## Planteamiento
+
+Se estima inicialmente la relación entre el índice de ventas ($V_{it}$), el índice de ocupación ($O_{it}$) y el índice relativo de interés por Black Friday ($B_{it}$):
+
+\[
+V_{it}=\alpha_i+\beta_1 O_{it}+\beta_2 B_{it}+u_{it}.
+\]
+
+En el modelo inicial, $i$ identifica la comunidad y $t$ el mes. La variable dependiente es el índice de ventas. El coeficiente $\beta_1$ mide la variación asociada al índice de ocupación, manteniendo fijo el interés digital; $\beta_2$ representa la asociación contemporánea con el indicador de búsquedas.
+
+La estrategia de estimación compara:
+
+- **Pooling:** impone un intercepto común y no modela las diferencias individuales permanentes.
+- **Efectos fijos individuales:** permite interceptos propios de cada comunidad, descontando sus características invariantes en el tiempo.
+- **Efectos aleatorios:** trata la heterogeneidad individual como un componente aleatorio, bajo las hipótesis correspondientes sobre su relación con las variables explicativas.
+- **Extensiones temporales:** añaden indicadores mensuales y una tendencia lineal, necesarios para estudiar hasta qué punto la asociación estimada está relacionada con los patrones temporales.
+- **Efectos fijos individuales y temporales:** incorporan tanto las diferencias permanentes entre comunidades autónomas como los efectos comunes a todas ellas en cada periodo. Esta especificación permite comprobar cómo cambia la asociación estimada entre interés digital y ventas al controlar de forma más exhaustiva la dimensión temporal.
+
+Los parámetros estimados describen **asociaciones condicionales**, no efectos causales identificados. La selección entre especificaciones debe apoyarse tanto en los contrastes como en sus supuestos y en el diseño no aleatorio de las regiones.
+
+```{r estimar-panel}
+datos_panel <- pdata.frame(panel, index = c("comunidad", "periodo"))
+modelo_pool <- plm(ventas ~ ocupacion + interes_bf_num,
+                   data = datos_panel, model = "pooling")
+modelo_fe <- plm(ventas ~ ocupacion + interes_bf_num,
+                 data = datos_panel, model = "within", effect = "individual")
+modelo_re <- plm(ventas ~ ocupacion + interes_bf_num,
+                 data = datos_panel, model = "random", effect = "individual")
+modelo_fe_estacional <- plm(
+  ventas ~ ocupacion + interes_bf_num + factor(mes),
+  data = datos_panel, model = "within", effect = "individual")
+
+panel$tendencia <- (as.integer(substr(panel$periodo, 1, 4)) - 2015) * 12 +
+                    as.integer(substr(panel$periodo, 6, 7))
+datos_panel_t <- pdata.frame(panel, index = c("comunidad", "periodo"))
+modelo_fe_tendencia <- plm(
+  ventas ~ ocupacion + interes_bf_num + factor(mes) + tendencia,
+  data = datos_panel_t, model = "within", effect = "individual")
+
+modelo_fe_doble <- plm(
+  ventas ~ ocupacion + interes_bf_num,
+  data = datos_panel,  model = "within",  effect = "twoways")
+
+modelos <- list(Pooling = modelo_pool,
+               `Efectos fijos` = modelo_fe,
+               `Efectos aleatorios` = modelo_re,
+               `EF + estacionalidad` = modelo_fe_estacional,
+               `EF + estacionalidad + tendencia` = modelo_fe_tendencia,
+               `EF individuales + temporales` = modelo_fe_doble)
+tabla_modelos <- do.call(rbind, lapply(modelos, function(m) {
+  c(Ocupacion = unname(coef(m)["ocupacion"]),
+    Interes_BF = unname(coef(m)["interes_bf_num"]))
+}))
+knitr::kable(round(tabla_modelos, 4),
+             caption = "Coeficientes estimados: comparación de especificaciones")
+```
+
+## Selección inicial de especificaciones
+
+```{r contrastes-panel}
+print(pFtest(modelo_fe, modelo_pool))
+print(phtest(modelo_fe, modelo_re))
+print(pFtest(modelo_fe_doble, modelo_fe))
+```
+
+El **contraste F** de homogeneidad rechaza la hipótesis de que el modelo agrupado recoja adecuadamente la heterogeneidad individual ($F=16,327$, $p<0,001$). El **contraste de Hausman** compara los estimadores de efectos fijos y aleatorios; se rechaza la hipótesis nula ($\chi^2=25,117$, $p<0,001$), por lo que se favorecen **efectos fijos individuales** frente a efectos aleatorios en la especificación inicial.
+
+La decisión también debe interpretarse a la luz del diseño: las ocho comunidades fueron seleccionadas deliberadamente y la dimensión temporal es grande en relación con la dimensión territorial ($T=132$ frente a $N=8$). Estos aspectos limitan la generalización territorial y hacen especialmente importante justificar la elección del modelo con argumentos económicos, además de los contrastes.
+
+**Contraste de efectos temporales.** Se ha comparado el modelo de efectos fijos individuales con una especificación de efectos fijos individuales y temporales. El contraste proporciona un estadístico F = 23,723, con 131 y 915 grados de libertad y un p-valor inferior a 0,001.
+
+Por tanto, se rechaza la hipótesis nula de ausencia de efectos temporales adicionales. Este resultado respalda la incorporación de efectos específicos para cada periodo, además de los efectos propios de cada comunidad autónoma.
+
+En la especificación de efectos dobles, el coeficiente estimado del interés por Black Friday es positivo (0,3282) y estadísticamente significativo según los errores estándar convencionales (p = 0,01484). Este resultado contrasta con la ausencia de significación observada en el modelo con indicadores estacionales y tendencia lineal.
+
+La diferencia evidencia que la relación estimada es sensible a la especificación temporal. Dado que las series regionales de Google Trends están normalizadas independientemente y todavía no se han completado los diagnósticos de los errores, este resultado debe interpretarse como una asociación condicional, no como una estimación causal del impacto de Black Friday.
+
+## Interpretación económica del modelo ampliado
+
+```{r tabla-coeficientes-final}
+resumen_final <- summary(modelo_fe_tendencia)$coefficients
+tabla_final <- data.frame(
+  Variable = c("Ocupación", "Interés Black Friday", "Tendencia temporal"),
+  Coeficiente = resumen_final[c("ocupacion", "interes_bf_num", "tendencia"), 1],
+  Error_estandar = resumen_final[c("ocupacion", "interes_bf_num", "tendencia"), 2],
+  Valor_p = resumen_final[c("ocupacion", "interes_bf_num", "tendencia"), 4],
+  row.names = NULL
+)
+tabla_final$Coeficiente <- round(tabla_final$Coeficiente, 5)
+
+tabla_final$Error_estandar <- round(tabla_final$Error_estandar, 5)
+
+tabla_final$Valor_p <- ifelse(tabla_final$Valor_p < 0.00001,
+  "< 0.00001",
+  sprintf("%.5f", tabla_final$Valor_p)
+)
+knitr::kable(tabla_final,
+             caption = "Estimación de efectos fijos con controles temporales: coeficientes y significación")
+```
+
+En la especificación de efectos fijos con estacionalidad y tendencia, el índice de ocupación presenta una asociación **positiva** con las ventas: su coeficiente estimado es cercano a **1,63 puntos del índice de ventas por cada punto adicional de ocupación**, manteniendo constantes las demás variables incluidas. El coeficiente contemporáneo de Google Trends es cercano a cero y no resulta estadísticamente significativo según los errores estándar convencionales. El signo de la tendencia condicionada no se debe confundir con el crecimiento no ajustado que se aprecia en los gráficos originales.
+
+La inclusión de indicadores mensuales permite controlar los patrones estacionales de las ventas, especialmente relevantes durante diciembre, según el análisis descriptivo. Por su parte, el interés digital por Black Friday se concentra principalmente en noviembre. Esta diferencia entre los patrones temporales de ambas variables dificulta separar sus asociaciones en una especificación puramente contemporánea.
+
+## Sensibilidad al tratamiento de los valores inferiores a uno
+
+La sustitución de `<1` por 0,5 afecta a numerosas observaciones. Para comprobar si nuestras conclusiones dependen de esa elección, reestimamos la especificación ampliada utilizando tres valores alternativos dentro del intervalo indicado: 0, 0,5 y 0,99. Se preservan las observaciones originales y solo se modifica la variable numérica de análisis.
+
+```{r sensibilidad-trends}
+sensibilidad <- do.call(rbind, lapply(c(0, 0.5, 0.99), function(v) {
+  d <- panel
+  d$interes_bf_num[d$interes_bf_menor1] <- v
+  pd <- pdata.frame(d, index=c("comunidad", "periodo"))
+  m <- plm(ventas ~ ocupacion + interes_bf_num + factor(mes) + tendencia,
+           data=pd, model="within", effect="individual")
+  info <- summary(m)$coefficients["interes_bf_num", ]
+  data.frame(Valor_imputado=v, Coeficiente=unname(info[1]), Valor_p=unname(info[4]))
+}))
+knitr::kable(round(sensibilidad, 5),
+             caption="Sensibilidad del coeficiente de interés digital al tratamiento de <1")
+```
+
+```{r sensibilidad-doble}
+# Sensibilidad del modelo con efectos fijos dobles
+sensibilidad_doble <- do.call(  rbind,  lapply(c(0, 0.5, 0.99), function(v) {
+    datos <- panel
+    datos$interes_bf_num[datos$interes_bf_menor1] <- v
+    datos <- pdata.frame(datos, index = c("comunidad", "periodo"))
+
+    m <- plm(ventas ~ ocupacion + interes_bf_num, data = datos, model = "within", effect = "twoways")
+    info <- summary(m)$coefficients["interes_bf_num", ]
+
+    data.frame(Valor_imputado = v,
+      Coeficiente = unname(info["Estimate"]),
+      Valor_p = unname(info["Pr(>|t|)"]))
+  }))
+
+knitr::kable(round(sensibilidad_doble, 5),
+  caption = "Sensibilidad del modelo de efectos fijos dobles")
+```
+
+**Análisis de sensibilidad del modelo de efectos fijos dobles.** Para evaluar la influencia del tratamiento de los valores inferiores a uno de Google Trends, se ha estimado nuevamente el modelo utilizando tres sustituciones alternativas: 0, 0,5 y 0,99.
+
+Los coeficientes del interés digital permanecen positivos y presentan magnitudes similares, entre 0,3176 y 0,3282. Asimismo, los p-valores convencionales se mantienen por debajo del umbral del 5 % en los tres casos.
+
+Estos resultados muestran que la asociación positiva identificada en la especificación de efectos fijos individuales y temporales no depende sustancialmente del valor utilizado para sustituir las observaciones inferiores a uno.
+
+No obstante, esta comprobación no resuelve los problemas de comparabilidad entre las series regionales de Google Trends ni garantiza la validez de la inferencia estadística ante posibles dependencias de los errores.
+
+Este análisis permite comprobar la estabilidad de los coeficientes frente a las distintas sustituciones consideradas, pero no recupera los valores exactos de las observaciones inferiores a uno.
+
+## Diagnóstico de autocorrelación de los residuos
+
+Para evaluar la estructura temporal de los errores del modelo de efectos fijos individuales y temporales, se ha calculado la autocorrelación de primer orden de los residuos para cada comunidad autónoma.
+
+```{r autocorrelacion-panel, echo=FALSE}
+indices <- plm::index(datos_panel)
+
+datos_residuos <- data.frame(
+  comunidad = as.character(indices[[1]]),
+  periodo = as.character(indices[[2]]),
+  residuo = as.numeric(residuals(modelo_fe_doble))
+)
+
+datos_residuos <- datos_residuos[
+  order(datos_residuos$comunidad, datos_residuos$periodo),
+]
+
+acf_regional <- sapply(
+  split(datos_residuos$residuo, datos_residuos$comunidad),
+  function(x) acf(x, lag.max = 1, plot = FALSE)$acf[2])
+
+knitr::kable(data.frame(Comunidad = names(acf_regional),
+    ACF_1 = round(as.numeric(acf_regional), 3)),
+  caption = "Autocorrelación de primer orden de los residuos por comunidad")
+```
+
+Los resultados muestran autocorrelaciones positivas en las ocho regiones, comprendidas entre 0,348 en Galicia y 0,713 en Comunitat Valenciana. También destaca Madrid, con una autocorrelación de 0,682.
+
+Estos resultados indican que los residuos conservan dependencia temporal incluso después de controlar las diferencias permanentes entre regiones y los efectos comunes a cada periodo.
+
+La presencia de autocorrelación cuestiona la fiabilidad de la inferencia basada exclusivamente en errores estándar convencionales. Por ello, aunque el interés por Black Friday presenta un coeficiente positivo y un p-valor convencional de 0,01484 en el modelo de efectos dobles, su significación debe interpretarse con cautela.
+
+Este diagnóstico es descriptivo y no constituye una corrección de los errores estándar. En consecuencia, el estudio identifica una asociación positiva condicionada a la especificación, pero no establece un efecto causal ni una significación robusta del interés digital sobre las ventas.
+
+## Limitaciones del modelo de panel
+
+La interpretación inferencial requiere cautela, ya que los índices analizados presentan patrones temporales y los residuos del modelo de efectos fijos dobles muestran autocorrelación positiva en las ocho comunidades. Por tanto, los p-valores convencionales deben interpretarse con prudencia y no permiten establecer por sí solos una significación estadística robusta.
+
+Además, la selección no aleatoria de las ocho comunidades limita la generalización territorial de los resultados, mientras que la normalización independiente de las series regionales de Google Trends dificulta su comparabilidad. Las diferencias de significación entre especificaciones muestran que la asociación estimada entre interés digital y ventas depende del tratamiento de los efectos temporales.
+
+En consecuencia, aunque se identifica una asociación positiva en el modelo de efectos fijos individuales y temporales, los resultados no permiten establecer una relación causal entre las búsquedas de Black Friday y las ventas minoristas.
+
+# Series temporales: pronóstico de ventas de Madrid
+
+## Serie y división temporal
+
+Se selecciona la serie mensual del índice de ventas minoristas de la Comunidad de Madrid. Se dispone de 132 meses (enero de 2015 a diciembre de 2025). Para evitar utilizar información futura en el entrenamiento, los modelos se estiman con los datos hasta diciembre de 2023 y se evalúan sobre enero de 2024–diciembre de 2025.
+
+```{r serie-madrid}
+madrid <- panel[panel$comunidad == "13 Madrid, Comunidad de", ]
+madrid <- madrid[order(madrid$periodo), ]
+ventas_ts <- ts(madrid$ventas, start = c(2015, 1), frequency = 12)
+entrenamiento <- window(ventas_ts, end = c(2023, 12))
+validacion <- window(ventas_ts, start = c(2024, 1))
+stopifnot(length(entrenamiento) == 108, length(validacion) == 24)
+```
+
+## Comparación predictiva en la muestra de validación
+
+Se comparan un modelo estacional ingenuo (`snaive`), una regresión con tendencia lineal e indicadores estacionales (`tslm`) y una extensión con tendencia cuadrática.
+
+```{r comparacion-pronosticos}
+pronostico_snaive <- snaive(entrenamiento, h = length(validacion))
+modelo_tslm <- tslm(entrenamiento ~ trend + season)
+pronostico_tslm <- forecast(modelo_tslm, h = length(validacion))
+modelo_cuadratico <- tslm(entrenamiento ~ trend + I(trend^2) + season)
+pronostico_cuadratico <- forecast(modelo_cuadratico, h = length(validacion))
+
+tabla_pronosticos <- rbind(
+  `Estacional ingenuo` = accuracy(pronostico_snaive, validacion)[2, c("RMSE", "MAE", "MAPE")],
+  `TSLM lineal` = accuracy(pronostico_tslm, validacion)[2, c("RMSE", "MAE", "MAPE")],
+  `TSLM cuadrático` = accuracy(pronostico_cuadratico, validacion)[2, c("RMSE", "MAE", "MAPE")]
+)
+knitr::kable(round(tabla_pronosticos, 3),
+             caption = "Errores de predicción en validación (2024–2025)")
+```
+
+En esta división temporal, el modelo `tslm` con tendencia lineal y estacionalidad obtiene menores errores que el modelo estacional ingenuo: el RMSE disminuye de 4,539 a 2,504 puntos y el MAE de 3,659 a 2,084 puntos. La extensión cuadrática empeora el resultado respecto al `tslm` lineal. **Una especificación más compleja no garantiza un mejor pronóstico fuera de muestra.** Estas comparaciones reflejan precisión predictiva, no causalidad.
+
+```{r figura-predicciones, fig.cap="Ventas observadas y pronósticos para el periodo de validación 2024–2025.", fig.width=8, fig.height=4.5, out.width="75%", fig.pos="H"}
+limites_pred <- range(c(as.numeric(validacion),
+                        as.numeric(pronostico_snaive$mean),
+                        as.numeric(pronostico_tslm$mean)))
+plot(validacion, type="l", lwd=2, ylim=limites_pred,
+     xlab="Año", ylab="Índice de ventas",
+     main="Madrid: predicción frente a valores observados")
+lines(pronostico_snaive$mean, lty=2)
+lines(pronostico_tslm$mean, lty=3, lwd=2)
+legend("topleft", c("Observado", "Estacional ingenuo", "TSLM lineal"),
+       lty=c(1,2,3), lwd=c(2,1,2), bty="n", cex=0.8)
+```
+
+La figura contrasta directamente las observaciones reservadas para validación con los pronósticos construidos usando datos hasta diciembre de 2023. De este modo los errores de la tabla tienen una interpretación visual, además de numérica.
+
+## Diagnóstico de residuos
+
+```{r diagnostico-residuos, fig.cap="Diagnóstico de los residuos del modelo TSLM lineal.", out.width="70%", fig.pos="H"}
+knitr::include_graphics("figures/diagnostico_residuos_tslm.png")
+```
+
+El diagnóstico del modelo `tslm` señala autocorrelación residual (contraste de Breusch–Godfrey, $p\approx 0.0068$), por lo que se rechaza la ausencia de correlación serial en los órdenes contrastados. La serie de errores presenta además una perturbación negativa extraordinaria alrededor de 2020. **El buen resultado relativo en validación no equivale a residuos completamente independientes**: todavía queda estructura que podría modelizarse.
+
+## Mejora del pronóstico mediante un modelo autorregresivo de los residuos (L5)
+
+Siguiendo el laboratorio L5, se estima un modelo autorregresivo de orden uno sobre los **residuos del TSLM calculados exclusivamente en entrenamiento**. El pronóstico corregido suma el pronóstico original y el pronóstico de sus residuos: $\widehat{Y}^{*}_{t+h}=\widehat{Y}_{t+h}+\widehat{E}_{t+h}$. Esta es una mejora adicional distinta de la tendencia cuadrática ya evaluada.
+
+```{r mejora-residuos}
+modelo_ar_residuos <- Arima(residuals(modelo_tslm),
+                           order = c(1, 0, 0), include.mean = FALSE)
+pronostico_residuos <- forecast(modelo_ar_residuos, h = length(validacion))
+pronostico_corregido <- as.numeric(pronostico_tslm$mean) +
+                         as.numeric(pronostico_residuos$mean)
+
+calcular_errores <- function(real, estimado) {
+  real <- as.numeric(real)
+  estimado <- as.numeric(estimado)
+  e <- real - estimado
+  c(RMSE=sqrt(mean(e^2)), MAE=mean(abs(e)),
+    MAPE=100*mean(abs(e/real)))
+}
+
+tabla_mejora <- rbind(
+  `TSLM sin corrección`=calcular_errores(validacion, pronostico_tslm$mean),
+  `TSLM + AR(1) en residuos`=calcular_errores(validacion, pronostico_corregido)
+)
+knitr::kable(round(tabla_mejora,3),
+             caption="Evaluación del ajuste adicional AR(1) de residuos (2024–2025)")
+```
+
+El resultado de esta comparación debe valorarse **fuera de muestra**. La incorporación de un modelo autorregresivo AR(1) sobre los residuos no consigue mejorar la precisión predictiva fuera de muestra. El RMSE aumenta de 2,504 a 2,507 puntos, el MAE pasa de 2,084 a 2,098 y el MAPE de 1,977 % a 1,984 %.
+
+Aunque el diagnóstico inicial detectó autocorrelación en los residuos, su modelización mediante un AR(1) sencillo no proporciona una mejora en el horizonte de validación considerado. En consecuencia, se mantiene como modelo preferido la regresión temporal con tendencia lineal y estacionalidad, por su menor error y mayor sencillez.
+
+## Evaluación mediante ventana deslizante
+
+La validación cruzada temporal se realiza **únicamente sobre el periodo de entrenamiento (2015–2023)**, con ventanas de 60 y 84 meses y horizontes de 1 y 12 meses. El conjunto de 2024–2025 permanece reservado para la evaluación anterior.
+
+```{r ventanas}
+ruta_cv <- "data/processed/resultados_cv.csv"
+stopifnot(file.exists(ruta_cv))
+resultados_cv <- read.csv(ruta_cv, stringsAsFactors = FALSE)
+tabla_cv <- resultados_cv[c("modelo", "ventana", "RMSE_h1", "RMSE_h12", "MAE_h1", "MAE_h12")]
+names(tabla_cv)[1] <- "Modelo"
+tabla_cv[-1] <- lapply(tabla_cv[-1], round, digits = 3)
+knitr::kable(tabla_cv, caption = "Errores mediante ventana deslizante en entrenamiento")
+```
+
+En las cuatro combinaciones estudiadas, `tslm` presenta errores inferiores a `snaive`, tanto a un mes como a doce meses. La magnitud de la mejora depende del horizonte y del tamaño de ventana: con una ventana de 84 meses y horizonte de 12, los RMSE de ambos métodos son muy similares. **Las ventanas de distinto tamaño pueden evaluar orígenes temporales diferentes**, por lo que las cifras no demuestran que un tamaño de entrenamiento sea universalmente superior. Esta validación cruzada se mantuvo dentro de 2015–2023 para evitar utilizar como información de selección los 24 meses de validación externa.
+
+## Descomposición y ajuste estacional
+
+Se aplican descomposiciones aditiva y multiplicativa para separar la tendencia, el patrón estacional y el componente irregular de las ventas de Madrid. La descomposición de la serie completa se utiliza como **descripción retrospectiva**, no para entrenar los modelos evaluados sobre 2024–2025.
+
+```{r descomp-aditiva, fig.cap="Descomposición aditiva del índice de ventas mensuales de Madrid.", out.width="70%", fig.pos="H"}
+knitr::include_graphics("figures/descomposicion_aditiva_madrid.png")
+```
+
+```{r descomp-multiplicativa, fig.cap="Descomposición multiplicativa del índice de ventas mensuales de Madrid.", out.width="70%", fig.pos="H"}
+knitr::include_graphics("figures/descomposicion_multiplicativa_madrid.png")
+```
+
+```{r ajuste-estacional, fig.cap="Serie original y ajustes estacionales aditivo y multiplicativo.", out.width="74%", fig.pos="H"}
+knitr::include_graphics("figures/ventas_ajustadas_estacionalidad_madrid.png")
+```
+
+En ambas descomposiciones se observa una tendencia creciente a largo plazo, una estacionalidad anual intensa y una perturbación negativa alrededor de 2020. Los ajustes estacionales atenúan los picos habituales, pero no eliminan la perturbación extraordinaria.
+
+La descomposición **aditiva** expresa la oscilación estacional en puntos del índice; la **multiplicativa**, mediante un factor proporcional al nivel de la serie. Las dos muestran patrones similares. La elección depende de si la amplitud de las oscilaciones parece mantenerse aproximadamente constante en términos absolutos o si aumenta proporcionalmente al nivel, tal como se explica en L7. La semejanza visual entre las versiones aditiva y multiplicativa **no demuestra por sí sola superioridad predictiva**: aquí se utilizan para interpretar la estructura de la serie.
+
+# Discusión y conclusiones
+
+## Respuesta a la pregunta económica
+
+El análisis de panel muestra una asociación positiva entre los índices de ocupación y ventas minoristas. Los contrastes de homogeneidad y Hausman favorecen inicialmente una especificación de efectos fijos individuales frente a los modelos agrupados y de efectos aleatorios. Asimismo, el contraste de efectos temporales evidencia la relevancia de incorporar efectos específicos para cada periodo.
+
+Los resultados relativos al interés digital por Black Friday dependen de la especificación econométrica. En el modelo de efectos fijos individuales con indicadores estacionales y tendencia lineal, su coeficiente no resulta estadísticamente significativo (p = 0,6127). Sin embargo, al incorporar efectos fijos individuales y temporales, se obtiene un coeficiente positivo de 0,3282, con un p-valor convencional de 0,01484.
+
+La comprobación de sensibilidad muestra que este segundo resultado se mantiene al sustituir los valores inferiores a uno de Google Trends por 0, 0,5 y 0,99. No obstante, el diagnóstico de residuos identifica autocorrelación positiva en las ocho comunidades, lo que exige cautela al interpretar los contrastes convencionales. Además, las series de Google Trends están normalizadas regionalmente de forma independiente.
+
+Por tanto, se identifica una asociación positiva condicionada a la especificación utilizada, pero no se dispone de evidencia suficiente para afirmar que dicha relación sea estadísticamente robusta ni que Black Friday produzca un efecto causal sobre las ventas.
+
+## Respuesta a la pregunta predictiva
+
+En la validación externa correspondiente a 2024–2025, el modelo de regresión temporal con tendencia lineal y estacionalidad presenta los menores errores entre las especificaciones evaluadas. Su RMSE de 2,504 puntos mejora el resultado del modelo estacional ingenuo (4,539) y del modelo con tendencia cuadrática (4,040).
+
+La evaluación mediante ventanas deslizantes respalda el mejor comportamiento relativo del modelo TSLM lineal, aunque la magnitud de la mejora depende del horizonte de predicción y del tamaño de la ventana.
+
+El diagnóstico de residuos detecta autocorrelación, por lo que también se ha evaluado una corrección autorregresiva AR(1). Esta alternativa no mejora los pronósticos fuera de muestra: el RMSE aumenta ligeramente de 2,504 a 2,507 puntos. En consecuencia, se mantiene el modelo TSLM lineal con estacionalidad como la alternativa preferida entre las comparadas.
+
+Finalmente, las descomposiciones aditiva y multiplicativa permiten identificar la tendencia, el patrón estacional y una perturbación extraordinaria alrededor de 2020, contribuyendo a interpretar la evolución de las ventas minoristas.
+
+## Limitaciones y posibles mejoras
+
+Las principales limitaciones son la selección no aleatoria de ocho comunidades, la comparación de índices de Google Trends normalizados por separado, la aproximación de registros `<1`, la posible dependencia temporal de los errores y la perturbación en 2020. Asimismo, los modelos no permiten inferir el impacto causal de Black Friday. **Tampoco se ha probado que Google Trends mejore el pronóstico**, porque los métodos predictivos evaluados usan el historial de ventas: demostrar esa mejora requeriría comparar, con un diseño temporal adecuado y sin información futura, un modelo que incorpore búsquedas y otro que no las utilice.
+
+Como posibles extensiones, sería interesante estudiar si la información digital disponible antes del periodo de predicción contribuye a mejorar los pronósticos de ventas. Asimismo, convendría profundizar en el diagnóstico de los modelos econométricos y aplicar métodos de inferencia que tengan en cuenta la dependencia temporal de los errores. Estas mejoras permitirían evaluar con mayor rigor la estabilidad de los resultados y distinguir entre las asociaciones observadas y las conclusiones estadísticamente robustas. Ninguna de estas extensiones se considera realizada en el presente estudio.
+
+# Reproducibilidad
+
+Se adjuntan el archivo fuente `.Rmd`, el informe PDF, los archivos originales y procesados y los scripts de R, así como las figuras auxiliares necesarias. El entorno de dependencias se documenta mediante `renv.lock`. El informe recalcula las tablas descriptivas, estimaciones econométricas y comparaciones predictivas a partir de `panel_black_friday.csv`; las métricas de ventana deslizante se leen del archivo auxiliar `resultados_cv.csv`, generado por el script de series temporales.
+
+Para regenerar los datos procesados desde la raíz del proyecto puede ejecutarse:
+
+```{r instrucciones-reproducir, eval=FALSE, echo=TRUE}
+source("scripts/preparar_datos.R", encoding = "UTF-8")
+```
+
+Para reconstruir el entorno de paquetes, desde R puede utilizarse `renv::restore()` en la raíz del proyecto. Para generar el documento, `rmarkdown::render("informe_EDIG.Rmd", output_format="pdf_document")` requiere además Pandoc y un motor LaTeX configurado.
+
+Las figuras estáticas se generan mediante los scripts correspondientes y se incluyen desde la carpeta `figures/`. Los métodos de panel y de series temporales aplicados siguen las técnicas de *Apuntes EDIG* (capítulos y laboratorios L1–L7). Las fuentes de datos proceden del INE y las descargas regionales de Google Trends documentadas en `data/README.md`.

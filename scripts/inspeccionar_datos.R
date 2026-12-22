@@ -102,3 +102,48 @@ setequal(
 
 identical(trends_espana$Mes, trends_valencia$Mes)
 identical(trends_espana$Mes, trends_madrid$Mes)
+
+
+# VALIDACION DE LAS NUEVAS SERIES REGIONALES
+
+archivos_nuevos <- c(
+  "trends_cataluna.csv",
+  "trends_andalucia.csv",
+  "trends_pais_vasco.csv",
+  "trends_galicia.csv",
+  "trends_aragon.csv",
+  "trends_castilla_leon.csv"
+)
+
+# Importar los archivos
+tablas <- lapply(archivos_nuevos, function(archivo) {
+  read.csv(
+    file.path("data/raw", archivo),
+    skip = 2,
+    stringsAsFactors = FALSE,
+    check.names = FALSE
+  )
+})
+
+# Resumen de las comprobaciones
+comprobacion <- data.frame(
+  archivo = archivos_nuevos,
+  filas = sapply(tablas, nrow),
+  columnas = sapply(tablas, ncol),
+  inicio = sapply(tablas, function(x) x$Mes[1]),
+  fin = sapply(tablas, function(x) tail(x$Mes, 1))
+)
+
+print(comprobacion)
+
+# ¿Todos contienen exactamente los mismos meses?
+meses_referencia <- tablas[[1]]$Mes
+
+coinciden_meses <- all(sapply(tablas, function(x) {
+  identical(x$Mes, meses_referencia)
+}))
+
+print(coinciden_meses)
+
+# Detener la ejecución si las fechas no coinciden
+stopifnot(coinciden_meses)
